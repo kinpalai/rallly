@@ -6,7 +6,7 @@ import { useCsvExporter } from "@/features/poll/components/manage-poll/use-csv-e
 import { Trans } from "@/i18n/client";
 import { PollSectionHeader } from "./poll-section";
 
-/** Every response as a spreadsheet, for working with outside Rallly. */
+/** Every response as a spreadsheet, for working with outside Kinpal. */
 export function PollExport() {
   const { exportToCsv } = useCsvExporter();
   return (

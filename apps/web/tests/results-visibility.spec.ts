@@ -15,7 +15,7 @@ import {
  * covered by the invite ballot spec.
  */
 
-const HOST_EMAIL = "results-visibility-host@rallly.co";
+const HOST_EMAIL = "results-visibility-host@kinpal.com";
 const YEAR = new Date().getFullYear() + 1;
 
 async function cleanup() {

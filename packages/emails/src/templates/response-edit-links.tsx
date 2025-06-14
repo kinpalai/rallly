@@ -123,8 +123,8 @@ async function ResponseEditLinksEmail({
 ResponseEditLinksEmail.PreviewProps = {
   title: "Untitled Poll",
   responses: [
-    { name: "Jessie Smith", editUrl: "https://rallly.co" },
-    { name: "Sam Smith", editUrl: "https://rallly.co/2" },
+    { name: "Jessie Smith", editUrl: "https://kinpal.com" },
+    { name: "Sam Smith", editUrl: "https://kinpal.com/2" },
   ],
   locale: "en",
   chrome: previewChrome,

@@ -87,7 +87,7 @@ export const webhookParticipantRefSchema = z
 const envelope = {
   version: z.string().meta({
     description:
-      "The payload contract this event was built against. Also sent as the `X-Rallly-Webhook-Version` header.",
+      "The payload contract this event was built against. Also sent as the `X-Kinpal-Webhook-Version` header.",
     example: WEBHOOK_VERSION,
   }),
   id: z.string().meta({
@@ -293,7 +293,7 @@ export const pollInviteCreatedEventSchema = z
         inviteUrl: z.url().meta({
           description:
             "The invitee's personal link. A response made through it is tied to this invite. Inviting a removed invitee again sends a new event with a new link, and the old one stops working.",
-          example: "https://rallly.co/invite/Xk3pQ9vLm2Ab?token=abc123",
+          example: "https://kinpal.com/invite/Xk3pQ9vLm2Ab?token=abc123",
         }),
       }),
     }),
@@ -301,7 +301,7 @@ export const pollInviteCreatedEventSchema = z
   .meta({
     id: "PollInviteCreatedEvent",
     description:
-      "The organizer invited someone by email. Sent once Rallly has emailed the invite, so an invite whose email could not be sent never produces one. When the space sends participant emails itself, sent as soon as the invite is created.",
+      "The organizer invited someone by email. Sent once Kinpal has emailed the invite, so an invite whose email could not be sent never produces one. When the space sends participant emails itself, sent as soon as the invite is created.",
   });
 
 export const webhookEventSchema = z

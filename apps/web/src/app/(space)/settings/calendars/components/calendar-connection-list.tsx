@@ -156,7 +156,7 @@ export function CalendarConnectionList({
               <AlertDescription>
                 <Trans
                   i18nKey="calendarNeedsReconnect"
-                  defaults="This account is missing permissions that Rallly needs. Reconnect it to check it for conflicts."
+                  defaults="This account is missing permissions that Kinpal needs. Reconnect it to check it for conflicts."
                 />
               </AlertDescription>
               <AlertAction>

@@ -7,7 +7,7 @@ excerpt: >-
   til en avstemning ved å skrive inn ett navn.
 ---
 
-Hvis du planlegger møter med de samme personene om og om igjen, har du sikkert måttet finne frem de samme e-postadressene hver gang. Nå kan du lagre dem i Rallly som kontakter, legge dem i grupper og invitere en hel gruppe til en avstemning samtidig.
+Hvis du planlegger møter med de samme personene om og om igjen, har du sikkert måttet finne frem de samme e-postadressene hver gang. Nå kan du lagre dem i Kinpal som kontakter, legge dem i grupper og invitere en hel gruppe til en avstemning samtidig.
 
 ![Kontaktsiden med ni personer, e-postadressene deres og gruppene de tilhører](/static/images/contacts/contacts.png)
 
@@ -29,25 +29,25 @@ Du kan også skrive inn navnet på én kontakt for å invitere bare den personen
 
 Du kan også lagre personer når de svarer. Åpne menyen ved siden av en deltaker som har oppgitt e-postadressen sin, på avstemningssiden, og velg **Legg til i kontakter** eller **Legg til i gruppe**.
 
-Rallly legger aldri automatisk til noen i kontaktene dine. De eneste personene der er de du selv har valgt å lagre.
+Kinpal legger aldri automatisk til noen i kontaktene dine. De eneste personene der er de du selv har valgt å lagre.
 
 ## Del kontakter med teamet ditt
 
-Kontakter tilhører området ditt, så alle i området kan bruke og redigere den samme listen. Hvis området ditt har mer enn ett medlem, må [samarbeid](https://support.rallly.co/spaces/collaboration) være slått på for at du skal kunne bruke dem. Dette er en del av Rallly Pro.
+Kontakter tilhører området ditt, så alle i området kan bruke og redigere den samme listen. Hvis området ditt har mer enn ett medlem, må [samarbeid](https://support.kinpal.com/spaces/collaboration) være slått på for at du skal kunne bruke dem. Dette er en del av Kinpal Pro.
 
 ## Tilgjengelig i alle abonnementer
 
-Hvis det bare er du som er i området ditt, er kontakter og grupper gratis. E-postinvitasjoner fungerer som før. De første 10 er gratis, og [Rallly Pro](/pricing) inkluderer et ubegrenset antall e-postinvitasjoner, opptil 100 per dag.
+Hvis det bare er du som er i området ditt, er kontakter og grupper gratis. E-postinvitasjoner fungerer som før. De første 10 er gratis, og [Kinpal Pro](/pricing) inkluderer et ubegrenset antall e-postinvitasjoner, opptil 100 per dag.
 
 ## Les mer
 
 Dokumentasjonen går gjennom alt mer detaljert:
 
-- [Om kontakter](https://support.rallly.co/contacts/introduction)
-- [Legg til og rediger kontakter](https://support.rallly.co/contacts/add)
-- [Bruk grupper](https://support.rallly.co/contacts/groups)
-- [Inviter deltakere](https://support.rallly.co/polls/invite)
+- [Om kontakter](https://support.kinpal.com/contacts/introduction)
+- [Legg til og rediger kontakter](https://support.kinpal.com/contacts/add)
+- [Bruk grupper](https://support.kinpal.com/contacts/groups)
+- [Inviter deltakere](https://support.kinpal.com/polls/invite)
 
-Hvis det mangler noe, eller noe ikke fungerer slik du forventer, kan du gi meg beskjed på [feedback@rallly.co](mailto:feedback@rallly.co).
+Hvis det mangler noe, eller noe ikke fungerer slik du forventer, kan du gi meg beskjed på [feedback@kinpal.com](mailto:feedback@kinpal.com).
 
 God planlegging :)

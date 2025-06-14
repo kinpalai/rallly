@@ -4,7 +4,7 @@ date: '2026-12-16'
 category: Product
 excerpt: 儲存一起安排活動的人員，將他們分組，並只要輸入一個名稱，就能邀請整個群組參加投票。
 ---
-如果你總是和同一群人一起安排活動，可能每次都得翻找相同的電子郵件地址。現在，你可以在 Rallly 中將他們儲存為聯絡人、加入群組，並一次邀請整個群組參加投票。
+如果你總是和同一群人一起安排活動，可能每次都得翻找相同的電子郵件地址。現在，你可以在 Kinpal 中將他們儲存為聯絡人、加入群組，並一次邀請整個群組參加投票。
 
 ![聯絡人頁面列出九位人員、他們的電子郵件地址，以及所屬的群組](/static/images/contacts/contacts.png)
 
@@ -26,25 +26,25 @@ excerpt: 儲存一起安排活動的人員，將他們分組，並只要輸入�
 
 你也可以在對方回覆時儲存聯絡人。在投票頁面中，開啟留下電子郵件地址的參與者旁邊的選單，然後選擇 **新增至聯絡人** 或 **新增至群組**。
 
-Rallly 絕不會自行將任何人新增到你的聯絡人中。其中只有你選擇儲存的人員。
+Kinpal 絕不會自行將任何人新增到你的聯絡人中。其中只有你選擇儲存的人員。
 
 ## 與團隊共用聯絡人
 
-聯絡人屬於你的空間，因此其中的所有人都能使用及編輯同一份清單。如果你的空間有多位成員，就必須開啟[協作](https://support.rallly.co/spaces/collaboration)才能使用聯絡人，而這項功能包含在 Rallly Pro 中。
+聯絡人屬於你的空間，因此其中的所有人都能使用及編輯同一份清單。如果你的空間有多位成員，就必須開啟[協作](https://support.kinpal.com/spaces/collaboration)才能使用聯絡人，而這項功能包含在 Kinpal Pro 中。
 
 ## 所有方案皆可使用
 
-如果你的空間中只有你一個人，聯絡人和群組都是免費的。傳送電子郵件邀請的方式也和以前一樣。前 10 封免費，而 [Rallly Pro](/pricing) 包含不限數量的電子郵件邀請，每天最多 100 封。
+如果你的空間中只有你一個人，聯絡人和群組都是免費的。傳送電子郵件邀請的方式也和以前一樣。前 10 封免費，而 [Kinpal Pro](/pricing) 包含不限數量的電子郵件邀請，每天最多 100 封。
 
 ## 進一步了解
 
 文件中詳細說明了所有相關內容：
 
-- [關於聯絡人](https://support.rallly.co/contacts/introduction)
-- [新增及編輯聯絡人](https://support.rallly.co/contacts/add)
-- [使用群組](https://support.rallly.co/contacts/groups)
-- [邀請參與者](https://support.rallly.co/polls/invite)
+- [關於聯絡人](https://support.kinpal.com/contacts/introduction)
+- [新增及編輯聯絡人](https://support.kinpal.com/contacts/add)
+- [使用群組](https://support.kinpal.com/contacts/groups)
+- [邀請參與者](https://support.kinpal.com/polls/invite)
 
-如果有任何遺漏，或功能運作方式不如預期，請透過 [feedback@rallly.co](mailto:feedback@rallly.co) 告訴我。
+如果有任何遺漏，或功能運作方式不如預期，請透過 [feedback@kinpal.com](mailto:feedback@kinpal.com) 告訴我。
 
 祝你安排順利 :)

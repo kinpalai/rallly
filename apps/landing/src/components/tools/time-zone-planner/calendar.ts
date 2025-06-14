@@ -60,11 +60,11 @@ export function createIcsFile(
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Rallly//Time zone meeting planner//EN",
+    "PRODID:-//Kinpal//Time zone meeting planner//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",
-    `UID:${event.uid}@rallly.co`,
+    `UID:${event.uid}@kinpal.com`,
     `DTSTAMP:${formatUtc(event.now)}`,
     `DTSTART:${formatUtc(event.start)}`,
     `DTEND:${formatUtc(event.end)}`,

@@ -470,7 +470,7 @@ export const pollOrganizerSchema = z
     name: z.string().meta({ example: "John Doe" }),
     email: z.email().meta({ example: "organizer@example.com" }),
     image: z.string().nullable().meta({
-      example: "https://cdn.rallly.co/avatars/cm3f7d1qa0000t2k9c6b8h4jr.jpg",
+      example: "https://cdn.kinpal.com/avatars/cm3f7d1qa0000t2k9c6b8h4jr.jpg",
     }),
   })
   .meta({ id: "PollOrganizer" });
@@ -485,7 +485,7 @@ const pollSchema = z
     location: z.string().nullable().meta({ example: "Conference Room A" }),
     conferencing: pollConferencingSchema.nullable().meta({
       description:
-        "The video call set on the poll, or `null`. A `meet`, `zoom`, `teams` or `webex` entry names the provider only and never carries a link here, even after the poll is scheduled: scheduling creates the meeting on the scheduled event, and Rallly emails the link to the organizer and the participants it notifies. A `custom` entry carries the organizer's label and, when given, the link.",
+        "The video call set on the poll, or `null`. A `meet`, `zoom`, `teams` or `webex` entry names the provider only and never carries a link here, even after the poll is scheduled: scheduling creates the meeting on the scheduled event, and Kinpal emails the link to the organizer and the participants it notifies. A `custom` entry carries the organizer's label and, when given, the link.",
       example: { provider: "zoom" },
     }),
     timeZone: z.string().nullable().meta({
@@ -551,10 +551,10 @@ const pollSchema = z
     options: z.array(pollOptionSchema),
     adminUrl: z
       .string()
-      .meta({ example: "https://app.rallly.co/polls/Xk3pQ9vLm2Ab" }),
+      .meta({ example: "https://app.kinpal.com/poll/Xk3pQ9vLm2Ab" }),
     inviteUrl: z
       .string()
-      .meta({ example: "https://rallly.co/invite/Xk3pQ9vLm2Ab" }),
+      .meta({ example: "https://kinpal.com/invite/Xk3pQ9vLm2Ab" }),
   })
   .meta({ id: "Poll" });
 
@@ -709,7 +709,7 @@ export const participantSchema = z
       description:
         "Link that lets the participant change their response without signing in. It is the same link their confirmation email carried. Anyone holding it can edit the response, so share it only with the participant.",
       example:
-        "https://rallly.co/invite/Xk3pQ9vLm2Ab?token=Vb3kQ9xTz2LmN8rYw4HsJ6dFg1PcXe7A",
+        "https://kinpal.com/invite/Xk3pQ9vLm2Ab?token=Vb3kQ9xTz2LmN8rYw4HsJ6dFg1PcXe7A",
     }),
     availability: z.array(availabilitySpanSchema).meta({
       description:
@@ -760,7 +760,7 @@ export const pollInviteSchema = z
     inviteUrl: z.string().meta({
       description:
         "The invitee's personal link. A response made through it is tied to this invite and starts with their name and email filled in. Anyone holding it can respond as the invitee, so share it only with them.",
-      example: "https://rallly.co/invite/Xk3pQ9vLm2Ab?token=abc123",
+      example: "https://kinpal.com/invite/Xk3pQ9vLm2Ab?token=abc123",
     }),
     createdAt: z.iso.datetime().meta({ example: "2025-01-10T12:00:00.000Z" }),
   })
@@ -801,7 +801,7 @@ const optionIdField = z.string().min(1).meta({
 
 const notifyOrganizerField = z.boolean().default(true).meta({
   description:
-    "Whether Rallly emails the poll organizer the booked time with a calendar file. Defaults to `true`. Set it to `false` when your own system already tells the organizer. Participant emails follow `notify` either way.",
+    "Whether Kinpal emails the poll organizer the booked time with a calendar file. Defaults to `true`. Set it to `false` when your own system already tells the organizer. Participant emails follow `notify` either way.",
   example: false,
 });
 
@@ -870,7 +870,7 @@ export const schedulePollInputSchema = z
   .meta({
     id: "SchedulePollInput",
     description:
-      '`notify` chooses which participants Rallly emails the chosen time to. `notifyParticipantIds` is required with `notify: "selected"` and not allowed otherwise. `notifyOrganizer` chooses whether the organizer gets their own email.',
+      '`notify` chooses which participants Kinpal emails the chosen time to. `notifyParticipantIds` is required with `notify: "selected"` and not allowed otherwise. `notifyOrganizer` chooses whether the organizer gets their own email.',
   });
 
 export const schedulePollSuccessResponseSchema = z

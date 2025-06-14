@@ -235,7 +235,7 @@ export const sendPollInvite = Effect.fn("pollInvite.sendPollInvite")(
       return { ok: false, reason: "paymentRequired" };
     }
 
-    // Both limits guard the reputation of the address Rallly sends from, so a
+    // Both limits guard the reputation of the address Kinpal sends from, so a
     // space that delivers its own invites is held to neither.
     const sendsEmail = sendsParticipantEmails(poll.space);
 

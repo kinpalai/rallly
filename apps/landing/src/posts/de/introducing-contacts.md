@@ -7,7 +7,7 @@ excerpt: >-
   zu und lade alle zu einer Umfrage ein, indem du einfach einen Namen eingibst.
 ---
 
-Wenn du immer wieder mit denselben Personen Termine planst, hast du wahrscheinlich jedes Mal dieselben E-Mail-Adressen herausgesucht. Jetzt kannst du sie in Rallly als Kontakte speichern, Kontaktgruppen zuordnen und eine ganze Gruppe auf einmal zu einer Umfrage einladen.
+Wenn du immer wieder mit denselben Personen Termine planst, hast du wahrscheinlich jedes Mal dieselben E-Mail-Adressen herausgesucht. Jetzt kannst du sie in Kinpal als Kontakte speichern, Kontaktgruppen zuordnen und eine ganze Gruppe auf einmal zu einer Umfrage einladen.
 
 ![Die Seite „Kontakte“ mit neun Personen, ihren E-Mail-Adressen und den Kontaktgruppen, denen sie angehören](/static/images/contacts/contacts.png)
 
@@ -29,25 +29,25 @@ Du kannst auch den Namen eines einzelnen Kontakts eingeben, um nur diese Person 
 
 Du kannst Personen auch speichern, wenn sie antworten. Öffne auf deiner Umfrageseite das Menü neben einem Teilnehmer, der seine E-Mail-Adresse hinterlassen hat, und wähle **Zu Kontakten hinzufügen** oder **Zur Kontaktgruppe hinzufügen**.
 
-Rallly fügt niemals selbstständig jemanden zu deinen Kontakten hinzu. Dort befinden sich nur Personen, die du selbst gespeichert hast.
+Kinpal fügt niemals selbstständig jemanden zu deinen Kontakten hinzu. Dort befinden sich nur Personen, die du selbst gespeichert hast.
 
 ## Kontakte mit deinem Team teilen
 
-Kontakte gehören zu deiner Gruppe, sodass alle Mitglieder dieselbe Liste verwenden und bearbeiten können. Wenn deine Gruppe mehr als ein Mitglied hat, muss [Zusammenarbeit](https://support.rallly.co/spaces/collaboration) aktiviert sein, damit du Kontakte verwenden kannst. Diese Funktion ist Teil von Rallly Pro.
+Kontakte gehören zu deiner Gruppe, sodass alle Mitglieder dieselbe Liste verwenden und bearbeiten können. Wenn deine Gruppe mehr als ein Mitglied hat, muss [Zusammenarbeit](https://support.kinpal.com/spaces/collaboration) aktiviert sein, damit du Kontakte verwenden kannst. Diese Funktion ist Teil von Kinpal Pro.
 
 ## In jedem Tarif verfügbar
 
-Wenn du allein in deiner Gruppe bist, sind Kontakte und Kontaktgruppen kostenlos. E-Mail-Einladungen funktionieren wie bisher. Die ersten 10 sind kostenlos, und [Rallly Pro](/pricing) umfasst unbegrenzt viele E-Mail-Einladungen, bis zu 100 pro Tag.
+Wenn du allein in deiner Gruppe bist, sind Kontakte und Kontaktgruppen kostenlos. E-Mail-Einladungen funktionieren wie bisher. Die ersten 10 sind kostenlos, und [Kinpal Pro](/pricing) umfasst unbegrenzt viele E-Mail-Einladungen, bis zu 100 pro Tag.
 
 ## Mehr erfahren
 
 In der Dokumentation findest du alle Einzelheiten:
 
-- [Über Kontakte](https://support.rallly.co/contacts/introduction)
-- [Kontakte hinzufügen und bearbeiten](https://support.rallly.co/contacts/add)
-- [Kontaktgruppen verwenden](https://support.rallly.co/contacts/groups)
-- [Teilnehmer einladen](https://support.rallly.co/polls/invite)
+- [Über Kontakte](https://support.kinpal.com/contacts/introduction)
+- [Kontakte hinzufügen und bearbeiten](https://support.kinpal.com/contacts/add)
+- [Kontaktgruppen verwenden](https://support.kinpal.com/contacts/groups)
+- [Teilnehmer einladen](https://support.kinpal.com/polls/invite)
 
-Wenn etwas fehlt oder nicht so funktioniert, wie du es erwartest, sag mir unter [feedback@rallly.co](mailto:feedback@rallly.co) Bescheid.
+Wenn etwas fehlt oder nicht so funktioniert, wie du es erwartest, sag mir unter [feedback@kinpal.com](mailto:feedback@kinpal.com) Bescheid.
 
 Viel Spaß beim Planen :)

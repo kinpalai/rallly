@@ -29,7 +29,7 @@ type FinalizeHostEmailProps = {
   conferencing?: EmailConferencing;
   pollUrl: string;
   attendees: string[];
-  /** Participants Rallly emailed a calendar invite. Zero when the host chose
+  /** Participants Kinpal emailed a calendar invite. Zero when the host chose
    * not to notify, the space sends its own, or the email budget ran out. */
   invitedCount: number;
 };
@@ -110,7 +110,7 @@ FinalizeHostEmail.PreviewProps = {
   attendees: ["johndoe@example.com", "janedoe@example.com"],
   invitedCount: 2,
   title: "Untitled Poll",
-  pollUrl: "https://rallly.co",
+  pollUrl: "https://kinpal.com",
   date: "Friday, 12th June 2020",
   time: "6:00 PM to 11:00 PM BST",
   locale: "en",

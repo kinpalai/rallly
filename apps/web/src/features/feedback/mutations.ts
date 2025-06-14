@@ -19,7 +19,7 @@ export const submitFeedback = Effect.fn("feedback.submitFeedback")(function* ({
   // the user sees success either way, as before.
   yield* Effect.promise(() =>
     sendRawEmail({
-      to: "feedback@rallly.co",
+      to: "feedback@kinpal.com",
       replyTo: userEmail,
       subject: "Feedback",
       text: `User: ${userName} (${userEmail})\n\n${content}`,

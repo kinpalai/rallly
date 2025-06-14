@@ -7,7 +7,7 @@ import {
   ogImageSize,
 } from "@/lib/og-image";
 
-export const alt = "Rallly: Find the best time to meet";
+export const alt = "Kinpal: Find the best time to meet";
 export const size = ogImageSize;
 export const contentType = "image/png";
 
@@ -66,7 +66,7 @@ export default async function Image(props: {
         }}
       >
         {/** biome-ignore lint/performance/noImgElement: satori renders plain img elements */}
-        <img alt="Rallly" src={logoSrc} height={64} />
+        <img alt="Kinpal" src={logoSrc} height={64} />
         <div
           style={{
             display: "flex",

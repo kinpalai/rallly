@@ -13,7 +13,7 @@ import { createUserInDb, loginWithEmail } from "./test-utils";
  */
 
 const POLL_ID = "poll-admin-page-poll";
-const HOST_EMAIL = "poll-admin-page-host@rallly.co";
+const HOST_EMAIL = "poll-admin-page-host@kinpal.com";
 const ALICE = "poll-admin-page-alice@example.com";
 const BOB = "poll-admin-page-bob@example.com";
 const YEAR = new Date().getFullYear() + 1;

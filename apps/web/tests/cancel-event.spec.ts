@@ -53,7 +53,7 @@ test.describe("Canceling an event", () => {
     const title = `Team sync ${runId}`;
     const event = await prisma.scheduledEvent.create({
       data: {
-        uid: `${randomUUID()}@rallly.co`,
+        uid: `${randomUUID()}@kinpal.com`,
         userId: creator.user.id,
         spaceId: space.id,
         title,
@@ -112,7 +112,7 @@ test.describe("Canceling an event", () => {
     const title = `Workshop ${runId}`;
     await prisma.scheduledEvent.create({
       data: {
-        uid: `${randomUUID()}@rallly.co`,
+        uid: `${randomUUID()}@kinpal.com`,
         userId: user.id,
         spaceId: space.id,
         title,

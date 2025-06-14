@@ -8,7 +8,7 @@ import { docsImagePath } from "./helpers";
 
 const organizer = {
   id: "docs-contacts-user",
-  email: "docs-contacts@rallly.co",
+  email: "docs-contacts@kinpal.com",
   name: "Jessie Smith",
 };
 const spaceId = "docs-contacts-space";

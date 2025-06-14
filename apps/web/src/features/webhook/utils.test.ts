@@ -213,7 +213,7 @@ describe("buildWebhookPayload", () => {
         inviteId: "inv_1",
         payload: {
           email: "alex@example.com",
-          inviteUrl: "https://rallly.co/invite/Xk3pQ9vLm2Ab?token=abc",
+          inviteUrl: "https://kinpal.com/invite/Xk3pQ9vLm2Ab?token=abc",
         },
         createdAt,
       },
@@ -227,7 +227,7 @@ describe("buildWebhookPayload", () => {
         invite: {
           id: "inv_1",
           email: "alex@example.com",
-          inviteUrl: "https://rallly.co/invite/Xk3pQ9vLm2Ab?token=abc",
+          inviteUrl: "https://kinpal.com/invite/Xk3pQ9vLm2Ab?token=abc",
         },
       },
     });

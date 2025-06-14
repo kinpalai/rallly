@@ -7,7 +7,7 @@ excerpt: >-
   iedereen in één keer uit voor een Poll door één naam te typen.
 ---
 
-Als je steeds opnieuw met dezelfde mensen afspraken maakt, heb je waarschijnlijk elke keer weer dezelfde e-mailadressen opgezocht. Je kunt ze nu in Rallly opslaan als contacten, ze in groepen zetten en in één keer een hele groep uitnodigen voor een Poll.
+Als je steeds opnieuw met dezelfde mensen afspraken maakt, heb je waarschijnlijk elke keer weer dezelfde e-mailadressen opgezocht. Je kunt ze nu in Kinpal opslaan als contacten, ze in groepen zetten en in één keer een hele groep uitnodigen voor een Poll.
 
 ![De pagina Contacten met negen mensen, hun e-mailadressen en de groepen waartoe ze behoren](/static/images/contacts/contacts.png)
 
@@ -29,25 +29,25 @@ Open **Contacten** in de zijbalk. Je kunt mensen één voor één toevoegen of o
 
 Je kunt mensen ook opslaan wanneer ze reageren. Open op je Poll-pagina het menu naast een deelnemer die zijn of haar e-mailadres heeft achtergelaten en kies **Aan contacten toevoegen** of **Aan groep toevoegen**.
 
-Rallly voegt nooit uit zichzelf iemand aan je contacten toe. De enige mensen die erin staan, zijn de mensen die jij hebt gekozen om op te slaan.
+Kinpal voegt nooit uit zichzelf iemand aan je contacten toe. De enige mensen die erin staan, zijn de mensen die jij hebt gekozen om op te slaan.
 
 ## Contacten delen met je team
 
-Contacten horen bij je Ruimte, zodat iedereen in de Ruimte dezelfde lijst kan gebruiken en bewerken. Als je Ruimte meer dan één lid heeft, moet [samenwerking](https://support.rallly.co/spaces/collaboration) zijn ingeschakeld om contacten te gebruiken. Dit maakt deel uit van Rallly Pro.
+Contacten horen bij je Ruimte, zodat iedereen in de Ruimte dezelfde lijst kan gebruiken en bewerken. Als je Ruimte meer dan één lid heeft, moet [samenwerking](https://support.kinpal.com/spaces/collaboration) zijn ingeschakeld om contacten te gebruiken. Dit maakt deel uit van Kinpal Pro.
 
 ## Beschikbaar voor elk abonnement
 
-Als jij de enige bent in je Ruimte, zijn contacten en groepen gratis. E-mailuitnodigingen versturen werkt zoals voorheen. De eerste 10 zijn gratis en [Rallly Pro](/pricing) bevat onbeperkte e-mailuitnodigingen, met een maximum van 100 per dag.
+Als jij de enige bent in je Ruimte, zijn contacten en groepen gratis. E-mailuitnodigingen versturen werkt zoals voorheen. De eerste 10 zijn gratis en [Kinpal Pro](/pricing) bevat onbeperkte e-mailuitnodigingen, met een maximum van 100 per dag.
 
 ## Meer informatie
 
 In de documentatie vind je alles in meer detail:
 
-- [Over contacten](https://support.rallly.co/contacts/introduction)
-- [Contacten toevoegen en bewerken](https://support.rallly.co/contacts/add)
-- [Groepen gebruiken](https://support.rallly.co/contacts/groups)
-- [Deelnemers uitnodigen](https://support.rallly.co/polls/invite)
+- [Over contacten](https://support.kinpal.com/contacts/introduction)
+- [Contacten toevoegen en bewerken](https://support.kinpal.com/contacts/add)
+- [Groepen gebruiken](https://support.kinpal.com/contacts/groups)
+- [Deelnemers uitnodigen](https://support.kinpal.com/polls/invite)
 
-Als er iets ontbreekt of niet werkt zoals je verwacht, laat het me weten via [feedback@rallly.co](mailto:feedback@rallly.co).
+Als er iets ontbreekt of niet werkt zoals je verwacht, laat het me weten via [feedback@kinpal.com](mailto:feedback@kinpal.com).
 
 Veel plezier met plannen :)

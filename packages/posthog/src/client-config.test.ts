@@ -166,10 +166,10 @@ describe("redactUrlCredentials", () => {
   it("redacts invite tokens under either name", () => {
     expect(
       redactUrlCredentials(
-        "https://app.rallly.co/invite/abc?token=s3cret&utm_source=email#top",
+        "https://app.kinpal.com/invite/abc?token=s3cret&utm_source=email#top",
       ),
     ).toBe(
-      "https://app.rallly.co/invite/abc?token=[redacted]&utm_source=email#top",
+      "https://app.kinpal.com/invite/abc?token=[redacted]&utm_source=email#top",
     );
     expect(redactUrlCredentials("/invite/abc?x=1&invite=s3cret")).toBe(
       "/invite/abc?x=1&invite=[redacted]",
@@ -177,8 +177,8 @@ describe("redactUrlCredentials", () => {
   });
 
   it("leaves URLs without a credential unchanged", () => {
-    expect(redactUrlCredentials("https://app.rallly.co/invite/abc")).toBe(
-      "https://app.rallly.co/invite/abc",
+    expect(redactUrlCredentials("https://app.kinpal.com/invite/abc")).toBe(
+      "https://app.kinpal.com/invite/abc",
     );
   });
 });

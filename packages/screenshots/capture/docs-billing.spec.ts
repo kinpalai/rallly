@@ -176,7 +176,7 @@ test("billing screenshots", async ({ page }) => {
   // The first visit compiles every route on the dev server.
   test.setTimeout(240_000);
   await deleteAllMessages();
-  await loginWithEmail(page, { email: "dev@rallly.co" });
+  await loginWithEmail(page, { email: "dev@kinpal.com" });
 
   // Hobby: the Upgrade button and the pay wall it opens.
   await selectSpace(hobbyMembershipId);
