@@ -22,7 +22,7 @@ import {
  */
 
 // The accounts CALENDARS_TEST_USER_EMAILS names in .env.test.
-const HOST_EMAIL = "finalize-calendar-host@rallly.co";
+const HOST_EMAIL = "finalize-calendar-host@kinpal.com";
 const MEMBER_EMAIL = "finalize-calendar-member@example.com";
 const GUEST_LIST = "Show participant list";
 

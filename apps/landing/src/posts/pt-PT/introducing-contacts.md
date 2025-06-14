@@ -6,7 +6,7 @@ excerpt: >-
   Guarde as pessoas com quem organiza reuniões, reúna-as em grupos e convide um
   grupo inteiro para uma sondagem escrevendo apenas um nome.
 ---
-Se organiza reuniões repetidamente com as mesmas pessoas, é provável que tenha de procurar os mesmos endereços de email todas as vezes. Agora pode guardá-las no Rallly como contactos, reuni-las em grupos e convidar um grupo inteiro para uma sondagem de uma só vez.
+Se organiza reuniões repetidamente com as mesmas pessoas, é provável que tenha de procurar os mesmos endereços de email todas as vezes. Agora pode guardá-las no Kinpal como contactos, reuni-las em grupos e convidar um grupo inteiro para uma sondagem de uma só vez.
 
 ![A página Contactos com uma lista de nove pessoas, os respetivos endereços de email e os grupos a que pertencem](/static/images/contacts/contacts.png)
 
@@ -28,25 +28,25 @@ Abra **Contactos** na barra lateral. Pode adicionar pessoas uma a uma ou clicar 
 
 Também pode guardar pessoas à medida que respondem. Na página da sua sondagem, abra o menu junto a um participante que tenha deixado o endereço de email e escolha **Adicionar aos contactos** ou **Adicionar ao grupo**.
 
-O Rallly nunca adiciona ninguém aos seus contactos por iniciativa própria. Os únicos contactos que lá estão são aqueles que escolheu guardar.
+O Kinpal nunca adiciona ninguém aos seus contactos por iniciativa própria. Os únicos contactos que lá estão são aqueles que escolheu guardar.
 
 ## Partilhar contactos com a sua equipa
 
-Os contactos pertencem ao seu espaço, por isso todas as pessoas que dele fazem parte podem usar e editar a mesma lista. Se o seu espaço tiver mais do que um membro, terá de ativar a [colaboração](https://support.rallly.co/spaces/collaboration) para os poder usar. Esta funcionalidade faz parte do Rallly Pro.
+Os contactos pertencem ao seu espaço, por isso todas as pessoas que dele fazem parte podem usar e editar a mesma lista. Se o seu espaço tiver mais do que um membro, terá de ativar a [colaboração](https://support.kinpal.com/spaces/collaboration) para os poder usar. Esta funcionalidade faz parte do Kinpal Pro.
 
 ## Disponível em todos os planos
 
-Se for a única pessoa no seu espaço, os contactos e os grupos são gratuitos. O envio de convites por email funciona como antes. Os primeiros 10 são gratuitos e o [Rallly Pro](/pricing) inclui convites por email ilimitados, até 100 por dia.
+Se for a única pessoa no seu espaço, os contactos e os grupos são gratuitos. O envio de convites por email funciona como antes. Os primeiros 10 são gratuitos e o [Kinpal Pro](/pricing) inclui convites por email ilimitados, até 100 por dia.
 
 ## Saiba mais
 
 A documentação explica tudo em mais detalhe:
 
-- [Sobre os contactos](https://support.rallly.co/contacts/introduction)
-- [Adicionar e editar contactos](https://support.rallly.co/contacts/add)
-- [Utilizar grupos](https://support.rallly.co/contacts/groups)
-- [Convidar participantes](https://support.rallly.co/polls/invite)
+- [Sobre os contactos](https://support.kinpal.com/contacts/introduction)
+- [Adicionar e editar contactos](https://support.kinpal.com/contacts/add)
+- [Utilizar grupos](https://support.kinpal.com/contacts/groups)
+- [Convidar participantes](https://support.kinpal.com/polls/invite)
 
-Se faltar alguma coisa ou algo não funcionar como esperado, diga-me através de [feedback@rallly.co](mailto:feedback@rallly.co).
+Se faltar alguma coisa ou algo não funcionar como esperado, diga-me através de [feedback@kinpal.com](mailto:feedback@kinpal.com).
 
 Boas reuniões :)

@@ -429,7 +429,7 @@ async function createZoomMeeting({
   );
 }
 
-// Rallly sends the invites, so Webex is told not to email anyone.
+// Kinpal sends the invites, so Webex is told not to email anyone.
 async function createWebexMeeting({
   accessToken,
   title,
@@ -556,7 +556,7 @@ async function createTeamsCheckMeeting({
     method: "POST",
     headers,
     body: JSON.stringify({
-      subject: "Rallly connection check",
+      subject: "Kinpal connection check",
       startDateTime: start.toISOString(),
       endDateTime: end.toISOString(),
     }),

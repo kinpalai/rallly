@@ -24,7 +24,7 @@ export class CalendarRequestError extends Data.TaggedError(
 
 /**
  * Whether events may still be created for the host with this email. Turned
- * off, an event that was waiting for its create gets Rallly's invites instead;
+ * off, an event that was waiting for its create gets Kinpal's invites instead;
  * removals go on.
  */
 export const AllowCalendarEventCreation = Context.Reference<

@@ -21,7 +21,7 @@ describe("shouldReportTurnstileError", () => {
     "110620",
     "200100",
   ])("ignores %s, which the visitor's environment causes", (code) => {
-    expect(shouldReportTurnstileError(code, "app.rallly.co")).toBe(false);
+    expect(shouldReportTurnstileError(code, "app.kinpal.com")).toBe(false);
   });
 
   it.each([
@@ -32,7 +32,7 @@ describe("shouldReportTurnstileError", () => {
     "400020",
     "400070",
   ])("reports %s", (code) => {
-    expect(shouldReportTurnstileError(code, "app.rallly.co")).toBe(true);
+    expect(shouldReportTurnstileError(code, "app.kinpal.com")).toBe(true);
   });
 
   it("ignores an unauthorized domain on deployment URLs only", () => {

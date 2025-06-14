@@ -14,7 +14,7 @@ dayjs.extend(timezone);
 /**
  * The six screenshots on the landing site's press kit page, written straight
  * into apps/landing/public/press/screenshots. Re-run after a UI change, then
- * rebuild rallly-press-kit.zip (see the README).
+ * rebuild kinpal-press-kit.zip (see the README).
  */
 
 const timeZone = "America/New_York";
@@ -22,7 +22,7 @@ const timeZone = "America/New_York";
 const pollId = "monthly-meetup";
 const organizer = {
   id: "screenshot-press-kit-user",
-  email: "press-kit@rallly.co",
+  email: "press-kit@kinpal.com",
   name: "Jessie Smith",
 };
 const spaceId = "screenshot-press-kit-space";
@@ -165,7 +165,7 @@ async function showProductionHost(page: Page) {
     );
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
       if (node.nodeValue?.includes(host)) {
-        node.nodeValue = node.nodeValue.replace(host, "app.rallly.co");
+        node.nodeValue = node.nodeValue.replace(host, "app.kinpal.com");
       }
     }
   }, new URL(page.url()).host);

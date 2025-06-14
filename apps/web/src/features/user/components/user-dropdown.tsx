@@ -126,7 +126,7 @@ export const UserDropdown = ({
           render={
             <Link
               target="_blank"
-              href="https://support.rallly.co"
+              href="https://support.kinpal.com"
               className="flex items-center gap-x-2"
             />
           }

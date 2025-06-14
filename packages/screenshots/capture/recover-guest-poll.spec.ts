@@ -22,7 +22,7 @@ const timeZone = "Europe/London";
 const pollId = "screenshot-recover-guest-poll";
 const guestId = "screenshot-recover-guest";
 // The seeded dev account, verified and with a space, logs in to recover.
-const organizerEmail = "dev@rallly.co";
+const organizerEmail = "dev@kinpal.com";
 
 const docsImage = (name: string) =>
   path.join(__dirname, "../../../apps/docs/images/guide", `${name}.png`);
@@ -57,7 +57,7 @@ test.beforeAll(async () => {
     data: {
       id: guestId,
       name: "Guest",
-      email: `${guestId}@rallly.co`,
+      email: `${guestId}@kinpal.com`,
       isAnonymous: true,
     },
   });

@@ -179,7 +179,7 @@ const { handler } = OAuthIntegration<Integration>({
         }),
       },
     };
-    // The administrator may have no Rallly account.
+    // The administrator may have no Kinpal account.
     if (type === "admin_consent_complete" || type === "admin_consent_fail") {
       trackSystemEvent(captured);
       return;
@@ -227,7 +227,7 @@ const { handler } = OAuthIntegration<Integration>({
         if (!env.MICROSOFT_CLIENT_ID || !env.MICROSOFT_CLIENT_SECRET) {
           return null;
         }
-        // An administrator who approves the app may have no Rallly account.
+        // An administrator who approves the app may have no Kinpal account.
         const session = await getSession();
         const access = getCalendarAccess(session?.user?.email);
         if (flow === "connect" && !access.outlookCalendar) {

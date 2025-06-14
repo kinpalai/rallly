@@ -5,7 +5,7 @@ category: Product
 excerpt: Save the people you schedule with, put them into groups and invite everyone to a poll by typing one name.
 ---
 
-If you schedule with the same people again and again, you've probably been digging up the same email addresses every time. You can now save them in Rallly as contacts, put them into groups and invite a whole group to a poll at once.
+If you schedule with the same people again and again, you've probably been digging up the same email addresses every time. You can now save them in Kinpal as contacts, put them into groups and invite a whole group to a poll at once.
 
 ![The Contacts page listing nine people with their email addresses and the groups they belong to](/static/images/contacts/contacts.png)
 
@@ -27,25 +27,25 @@ Open **Contacts** from the sidebar. You can add people one at a time, or click *
 
 You can also save people as they respond. On your poll page, open the menu next to a participant who left their email address and choose **Add to contacts** or **Add to group**.
 
-Rallly never adds anyone to your contacts on its own. The only people in there are the ones you chose to save.
+Kinpal never adds anyone to your contacts on its own. The only people in there are the ones you chose to save.
 
 ## Sharing contacts with your team
 
-Contacts belong to your space, so everyone in it can use and edit the same list. If your space has more than one member, you'll need to have [collaboration](https://support.rallly.co/spaces/collaboration) turned on to use them, which is part of Rallly Pro.
+Contacts belong to your space, so everyone in it can use and edit the same list. If your space has more than one member, you'll need to have [collaboration](https://support.kinpal.com/spaces/collaboration) turned on to use them, which is part of Kinpal Pro.
 
 ## Available on every plan
 
-If it's just you in your space, contacts and groups are free. Sending email invites works as before. Your first 10 are free, and [Rallly Pro](/pricing) includes unlimited email invites, up to 100 per day.
+If it's just you in your space, contacts and groups are free. Sending email invites works as before. Your first 10 are free, and [Kinpal Pro](/pricing) includes unlimited email invites, up to 100 per day.
 
 ## Learn more
 
 The documentation covers everything in more detail:
 
-- [About contacts](https://support.rallly.co/contacts/introduction)
-- [Add and edit contacts](https://support.rallly.co/contacts/add)
-- [Groups](https://support.rallly.co/contacts/groups)
-- [Invite participants](https://support.rallly.co/polls/invite)
+- [About contacts](https://support.kinpal.com/contacts/introduction)
+- [Add and edit contacts](https://support.kinpal.com/contacts/add)
+- [Groups](https://support.kinpal.com/contacts/groups)
+- [Invite participants](https://support.kinpal.com/polls/invite)
 
-If something is missing or doesn't work the way you expect, let me know at [feedback@rallly.co](mailto:feedback@rallly.co).
+If something is missing or doesn't work the way you expect, let me know at [feedback@kinpal.com](mailto:feedback@kinpal.com).
 
 Happy scheduling :)

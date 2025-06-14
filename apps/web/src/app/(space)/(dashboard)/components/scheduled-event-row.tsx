@@ -126,7 +126,7 @@ export function ScheduledEventRowActions({
               ) : (
                 <Trans
                   i18nKey="cancelEventNoEmailsDescription"
-                  defaults="The event will be canceled. Rallly won't email its guests because participant emails are turned off for this space."
+                  defaults="The event will be canceled. Kinpal won't email its guests because participant emails are turned off for this space."
                 />
               )}
             </AlertDialogDescription>

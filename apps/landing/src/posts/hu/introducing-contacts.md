@@ -7,7 +7,7 @@ excerpt: >-
   és hívj meg mindenkit egy szavazásra egyetlen név beírásával.
 ---
 
-Ha gyakran egyeztetsz ugyanazokkal az emberekkel, valószínűleg minden alkalommal újra elő kellett keresned ugyanazokat az email-címeket. Mostantól névjegyként mentheted el őket a Ralllyban, csoportokba rendezheted őket, és egyszerre egy egész csoportot is meghívhatsz egy szavazásra.
+Ha gyakran egyeztetsz ugyanazokkal az emberekkel, valószínűleg minden alkalommal újra elő kellett keresned ugyanazokat az email-címeket. Mostantól névjegyként mentheted el őket a Kinpalban, csoportokba rendezheted őket, és egyszerre egy egész csoportot is meghívhatsz egy szavazásra.
 
 ![A Névjegyek oldal kilenc személyt és email-címüket, valamint a hozzájuk tartozó csoportokat jeleníti meg](/static/images/contacts/contacts.png)
 
@@ -29,25 +29,25 @@ Nyisd meg a **Névjegyek** oldalt az oldalsávból. Az embereket egyenként is h
 
 Az embereket akkor is elmentheted, amikor válaszolnak. A szavazás oldalán nyisd meg a menüt egy olyan résztvevő mellett, aki megadta az email-címét, majd válaszd a **Hozzáadás a névjegyekhez** vagy a **Hozzáadás a csoporthoz** lehetőséget.
 
-A Rallly soha nem ad hozzá automatikusan senkit a névjegyeidhez. Csak azok szerepelnek ott, akiket te választottál ki mentésre.
+A Kinpal soha nem ad hozzá automatikusan senkit a névjegyeidhez. Csak azok szerepelnek ott, akiket te választottál ki mentésre.
 
 ## Névjegyek megosztása a csapatoddal
 
-A névjegyek a munkateredhez tartoznak, ezért minden tag használhatja és szerkesztheti ugyanazt a listát. Ha a munkaterednek egynél több tagja van, a használatukhoz be kell kapcsolnod az [együttműködést](https://support.rallly.co/spaces/collaboration), amely a Rallly Pro része.
+A névjegyek a munkateredhez tartoznak, ezért minden tag használhatja és szerkesztheti ugyanazt a listát. Ha a munkaterednek egynél több tagja van, a használatukhoz be kell kapcsolnod az [együttműködést](https://support.kinpal.com/spaces/collaboration), amely a Kinpal Pro része.
 
 ## Minden csomagban elérhető
 
-Ha csak te vagy a munkateredben, a névjegyek és a csoportok ingyenesek. Az emailes meghívók küldése ugyanúgy működik, mint korábban. Az első 10 meghívó ingyenes, a [Rallly Pro](/pricing) pedig korlátlan számú emailes meghívást tartalmaz, naponta legfeljebb 100-at.
+Ha csak te vagy a munkateredben, a névjegyek és a csoportok ingyenesek. Az emailes meghívók küldése ugyanúgy működik, mint korábban. Az első 10 meghívó ingyenes, a [Kinpal Pro](/pricing) pedig korlátlan számú emailes meghívást tartalmaz, naponta legfeljebb 100-at.
 
 ## További információ
 
 A dokumentációban mindent részletesebben is megtalálsz:
 
-- [A névjegyekről](https://support.rallly.co/contacts/introduction)
-- [Névjegyek hozzáadása és szerkesztése](https://support.rallly.co/contacts/add)
-- [Csoportok használata](https://support.rallly.co/contacts/groups)
-- [Résztvevők meghívása](https://support.rallly.co/polls/invite)
+- [A névjegyekről](https://support.kinpal.com/contacts/introduction)
+- [Névjegyek hozzáadása és szerkesztése](https://support.kinpal.com/contacts/add)
+- [Csoportok használata](https://support.kinpal.com/contacts/groups)
+- [Résztvevők meghívása](https://support.kinpal.com/polls/invite)
 
-Ha valami hiányzik, vagy nem úgy működik, ahogy vártad, írj a [feedback@rallly.co](mailto:feedback@rallly.co) címre.
+Ha valami hiányzik, vagy nem úgy működik, ahogy vártad, írj a [feedback@kinpal.com](mailto:feedback@kinpal.com) címre.
 
 Jó szervezést! :)

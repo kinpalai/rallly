@@ -140,7 +140,7 @@ async function bookEvent({
   await prisma.scheduledEvent.create({
     data: {
       id: scheduledEventId,
-      uid: `${scheduledEventId}@rallly.co`,
+      uid: `${scheduledEventId}@kinpal.com`,
       userId,
       spaceId,
       title: "Team offsite",
@@ -197,7 +197,7 @@ const cancel = (scheduledEventId: string) =>
     ),
   );
 
-test("Google invites only the guests the host chose, and Rallly emails nobody", async () => {
+test("Google invites only the guests the host chose, and Kinpal emails nobody", async () => {
   const { scheduledEventId } = await bookEvent();
   const calendar = calendarThat();
 
@@ -249,7 +249,7 @@ test("the guests see each other only when the host chose that", async () => {
   ]);
 });
 
-test("Rallly sends the invites when access was revoked", async () => {
+test("Kinpal sends the invites when access was revoked", async () => {
   const { scheduledEventId, guestUids } = await bookEvent();
 
   expect(
@@ -409,7 +409,7 @@ test("a removal Google does not answer is tried again by the scheduled run", asy
   );
 });
 
-test("the host is asked to delete an event Rallly can no longer reach", async () => {
+test("the host is asked to delete an event Kinpal can no longer reach", async () => {
   const { scheduledEventId } = await bookEvent();
   await run(createCalendarEntry({ scheduledEventId }));
   await cancel(scheduledEventId);
@@ -512,7 +512,7 @@ test("a host banned since the booking invites nobody through Google", async () =
   }
 });
 
-test("with calendar events turned off, Rallly sends the invites that were waiting", async () => {
+test("with calendar events turned off, Kinpal sends the invites that were waiting", async () => {
   const { scheduledEventId, guestUids } = await bookEvent();
   await prisma.calendarEntry.update({
     where: { scheduledEventId },

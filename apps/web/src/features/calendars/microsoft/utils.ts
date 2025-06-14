@@ -135,12 +135,12 @@ export const graphEventsSchema = z.object({
 
 /**
  * Microsoft gives an event its own id, which is lost when its answer is. So
- * Rallly's id is kept on the event as well, in a property only apps can see.
+ * Kinpal's id is kept on the event as well, in a property only apps can see.
  */
 const EVENT_ID_PROPERTY =
-  "String {0903f5eb-306a-4d67-80cb-1f554d9c400a} Name RalllyEventId";
+  "String {0903f5eb-306a-4d67-80cb-1f554d9c400a} Name KinpalEventId";
 
-/** Finds the event with this id of Rallly's. The id is hexadecimal. */
+/** Finds the event with this id of Kinpal's. The id is hexadecimal. */
 export function getEventIdFilter(eventId: string) {
   return `singleValueExtendedProperties/Any(ep: ep/id eq '${EVENT_ID_PROPERTY}' and ep/value eq '${eventId}')`;
 }

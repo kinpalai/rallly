@@ -119,7 +119,7 @@ export function createOutlookCalendar({
   const getEventsUrl = (calendarId: string) =>
     `${CALENDARS_URL}/${encodeURIComponent(calendarId)}/events`;
 
-  /** The events in the calendar that Rallly created with this id. */
+  /** The events in the calendar that Kinpal created with this id. */
   const findEvents = ({
     calendarId,
     eventId,
@@ -237,7 +237,7 @@ export function createOutlookCalendar({
       };
     }),
 
-    // Rallly doesn't read titles in Outlook, so a calendar asked for is
+    // Kinpal doesn't read titles in Outlook, so a calendar asked for is
     // reported and its busy times are used instead.
     listBusyEvents: ({ calendarIds }) =>
       Effect.succeed({

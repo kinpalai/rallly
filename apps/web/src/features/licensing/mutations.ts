@@ -146,7 +146,7 @@ export const createLicenseCheckoutSession = Effect.fn(
           },
         ],
         mode: "payment",
-        success_url: "https://rallly.co/licensing/thank-you",
+        success_url: "https://kinpal.com/licensing/thank-you",
         allow_promotion_codes: true,
         billing_address_collection: "required",
         tax_id_collection: {

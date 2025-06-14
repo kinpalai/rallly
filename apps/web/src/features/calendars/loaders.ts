@@ -38,7 +38,7 @@ export const loadDefaultCalendarId = cache(async () => {
   return result?.defaultDestinationCalendarId ?? null;
 });
 
-/** The user's calendars Rallly may create events in, and their default one. */
+/** The user's calendars Kinpal may create events in, and their default one. */
 export const loadEventCalendars = cache(async () => {
   const { calendarEvents } = await loadCalendarAccess();
   if (!calendarEvents) {

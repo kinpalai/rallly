@@ -103,7 +103,7 @@ export function SelfManagedEmailsSwitch({
           <FieldDescription>
             <Trans
               i18nKey="selfManagedEmailsDescription"
-              defaults="Rallly won't email participants in this space. Use webhooks to send your own emails instead. <a>Learn more</a>"
+              defaults="Kinpal won't email participants in this space. Use webhooks to send your own emails instead. <a>Learn more</a>"
               components={{ a: <DocsLink /> }}
             />
           </FieldDescription>
@@ -113,7 +113,7 @@ export function SelfManagedEmailsSwitch({
             <FieldDescription>
               <Trans
                 i18nKey="selfManagedEmailsInactive"
-                defaults="Not active without Pro. Rallly is emailing participants until this space upgrades."
+                defaults="Not active without Pro. Kinpal is emailing participants until this space upgrades."
               />
             </FieldDescription>
           ) : null}
@@ -137,7 +137,7 @@ export function SelfManagedEmailsSwitch({
             <AlertDialogDescription>
               <Trans
                 i18nKey="selfManagedEmailsConfirmDescription"
-                defaults="Participants will stop getting invites, confirmations and schedule changes from Rallly. This can make the experience worse for them. <a>See what you need to handle</a>"
+                defaults="Participants will stop getting invites, confirmations and schedule changes from Kinpal. This can make the experience worse for them. <a>See what you need to handle</a>"
                 components={{ a: <DocsLink /> }}
               />
             </AlertDialogDescription>

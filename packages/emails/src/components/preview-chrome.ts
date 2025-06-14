@@ -6,12 +6,12 @@ import type { EmailChrome } from "../types";
  */
 export const previewChrome: EmailChrome = {
   logoUrl: "https://d39ixtfgglw55o.cloudfront.net/images/rallly-logo-mark.png",
-  baseUrl: "https://app.rallly.co",
-  domain: "app.rallly.co",
-  shareUrl: "https://rallly.co",
-  shareDomain: "rallly.co",
-  supportEmail: "support@rallly.co",
-  appName: "Rallly",
+  baseUrl: "https://app.kinpal.com",
+  domain: "app.kinpal.com",
+  shareUrl: "https://kinpal.com",
+  shareDomain: "kinpal.com",
+  supportEmail: "support@kinpal.com",
+  appName: "Kinpal",
   primaryColor: "#4f46e5",
   hideAttribution: false,
 };

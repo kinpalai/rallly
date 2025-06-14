@@ -23,7 +23,7 @@ const destinationSelect = {
 
 /**
  * The calendar to create a user's event in: the given one, or their default.
- * Null when there is none, it isn't theirs, or Rallly may not create events
+ * Null when there is none, it isn't theirs, or Kinpal may not create events
  * in it.
  */
 export async function getCalendarDestination({

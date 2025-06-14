@@ -1,26 +1,26 @@
 ---
 title: "Self-managed emails"
 icon: "envelope"
-description: "Send participant emails from your own system instead of Rallly."
+description: "Send participant emails from your own system instead of Kinpal."
 ---
 
-By default Rallly emails participants for you. You can turn those emails off for a space and send your own. Nothing replaces them until you build it: your system has to receive webhook events and send the emails that apply. Emails to the organizer and members still go out.
+By default Kinpal emails participants for you. You can turn those emails off for a space and send your own. Nothing replaces them until you build it: your system has to receive webhook events and send the emails that apply. Emails to the organizer and members still go out.
 
 <Warning>
-  This can make the experience worse for participants. Rallly does not check that you send these emails, and if you do not handle an event, participants hear nothing. Only turn them off if you understand the consequences.
+  This can make the experience worse for participants. Kinpal does not check that you send these emails, and if you do not handle an event, participants hear nothing. Only turn them off if you understand the consequences.
 </Warning>
 
-## Turning off Rallly's emails
+## Turning off Kinpal's emails
 
 1. [Add an endpoint](/api-reference/webhooks#adding-an-endpoint) that subscribes to every event below.
 2. Build your own version of each email, and test it. Not every event needs an email: see [Event invites](#event-invites) and [Event cancellations](#event-cancellations).
 3. As the space owner, open **Settings → Advanced** and turn on **Turn off participant emails**.
 
-The setting only applies while the space is on Pro. If the space leaves Pro, webhooks stop and Rallly emails participants again.
+The setting only applies while the space is on Pro. If the space leaves Pro, webhooks stop and Kinpal emails participants again.
 
 ## Events to handle
 
-| Email Rallly stops sending | Event to handle | If you do not send it |
+| Email Kinpal stops sending | Event to handle | If you do not send it |
 | --- | --- | --- |
 | Poll invite | `poll.invite.created` | People invited by email never receive their link to the poll |
 | Response confirmation | `poll.participant.created` | Participants have no record of their response and no link to change it |

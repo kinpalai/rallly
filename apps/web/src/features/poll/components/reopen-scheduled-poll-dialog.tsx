@@ -87,7 +87,7 @@ export function ReopenScheduledPollDialog({
             ) : (
               <Trans
                 i18nKey="reopenScheduledPollNoEmailsDescription"
-                defaults="The event will be canceled. Rallly won't email its guests because participant emails are turned off for this space. Participants will be able to change their responses again."
+                defaults="The event will be canceled. Kinpal won't email its guests because participant emails are turned off for this space. Participants will be able to change their responses again."
               />
             )}
           </AlertDialogDescription>

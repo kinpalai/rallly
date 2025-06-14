@@ -2,7 +2,7 @@ import { resolveSpaceTier } from "@/features/billing/utils";
 import type { SpaceTier } from "@/features/space/schema";
 
 /**
- * Every kind of email Rallly sends to the participants and invitees of a
+ * Every kind of email Kinpal sends to the participants and invitees of a
  * space's polls and events. Emails to the host and members are not
  * participant emails and always go.
  */
@@ -16,7 +16,7 @@ export type ParticipantEmailKind =
 
 /**
  * The emails that stop when a space turns on self-managed participant
- * emails. This list is the switch, not a description of it: Rallly keeps
+ * emails. This list is the switch, not a description of it: Kinpal keeps
  * sending any kind that is left out. The webhook event that replaces each one
  * is documented for integrators in
  * apps/docs/api-reference/webhooks/self-managed-emails.mdx, so change both
@@ -27,7 +27,7 @@ export const SELF_MANAGED_PARTICIPANT_EMAILS: readonly ParticipantEmailKind[] =
     "poll_invite",
     "response_confirmation",
     "response_edit_links",
-    // Includes the invites the host's calendar provider sends for Rallly.
+    // Includes the invites the host's calendar provider sends for Kinpal.
     "event_invite",
     "event_cancellation",
     // No webhook event yet: public event pages are unreleased.
@@ -35,7 +35,7 @@ export const SELF_MANAGED_PARTICIPANT_EMAILS: readonly ParticipantEmailKind[] =
   ];
 
 /**
- * Whether Rallly sends this participant email for a space. The setting only
+ * Whether Kinpal sends this participant email for a space. The setting only
  * holds while the space is on Pro: webhooks stop with the plan, so a space
  * that downgrades would otherwise leave its participants with no emails.
  */

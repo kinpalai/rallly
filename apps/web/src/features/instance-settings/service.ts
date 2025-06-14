@@ -25,7 +25,7 @@ export const UpdateCheckConfig = Context.Reference<{
 });
 
 /**
- * Asks the Rallly API if a newer version is available. A failed check is
+ * Asks the Kinpal API if a newer version is available. A failed check is
  * logged and answers null: it must not break the page that shows it.
  */
 export class UpdateChecker extends Context.Service<

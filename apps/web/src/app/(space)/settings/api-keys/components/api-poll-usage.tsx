@@ -63,7 +63,7 @@ async function UnavailableReason({
           components={{
             a: (
               <a
-                href="mailto:support@rallly.co"
+                href="mailto:support@kinpal.com"
                 className="text-primary underline-offset-4 hover:underline"
               />
             ),

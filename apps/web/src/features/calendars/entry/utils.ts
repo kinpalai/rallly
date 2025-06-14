@@ -3,7 +3,7 @@ import { anchorFloatingTime } from "@/lib/datetime/wall-time";
 import { CALENDAR_ENTRY_REMOVAL_DELAYS_MS } from "./constants";
 
 /**
- * The id Rallly gives an event in the provider's calendar, always the same
+ * The id Kinpal gives an event in the provider's calendar, always the same
  * for one scheduled event. Google allows only 0-9 and a-v.
  */
 export function getProviderEventId(scheduledEventId: string) {
@@ -46,7 +46,7 @@ export function buildCalendarEventInput({
   };
   locationText: string | undefined;
   conferencingUri: string | undefined;
-  /** Left out when the space has removed Rallly branding. */
+  /** Left out when the space has removed Kinpal branding. */
   pollUrl: string | undefined;
   guests: { name: string; email: string }[];
   /** The account that owns the calendar. */

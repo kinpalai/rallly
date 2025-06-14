@@ -12,7 +12,7 @@ import { useTranslation } from "@/i18n/client";
  */
 export const ProBadge = ({ className }: { className?: string }) => {
   const { t } = useTranslation();
-  const label = t("proBadgeUnlock", { defaultValue: "Unlock with Rallly Pro" });
+  const label = t("proBadgeUnlock", { defaultValue: "Unlock with Kinpal Pro" });
   return (
     <Tooltip delay={0}>
       <TooltipTrigger

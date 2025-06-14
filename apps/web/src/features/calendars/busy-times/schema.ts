@@ -7,7 +7,7 @@ export const busyTimesQuerySchema = z
     start: z.date(),
     end: z.date(),
     timeZone: timeZoneSchema,
-    /** Whether to read what the user is busy with, where Rallly may. */
+    /** Whether to read what the user is busy with, where Kinpal may. */
     withEvents: z.boolean().default(false),
   })
   .refine(({ start, end }) => start < end, {

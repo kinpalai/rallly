@@ -113,7 +113,7 @@ export default async function Page(props: {
               t={t}
               ns="home"
               i18nKey="iepMeetingsFaqParentsAnswer"
-              defaults="No. Parents open the link on their phone or computer, enter their name and pick the times they can make. Rallly shows its buttons and labels in the language their browser uses, including Spanish and Chinese, so families who prefer another language can still respond on their own."
+              defaults="No. Parents open the link on their phone or computer, enter their name and pick the times they can make. Kinpal shows its buttons and labels in the language their browser uses, including Spanish and Chinese, so families who prefer another language can still respond on their own."
             />
           </FaqItem>
           <FaqItem
@@ -184,7 +184,7 @@ export default async function Page(props: {
               t={t}
               ns="home"
               i18nKey="iepMeetingsFaqHideNamesAnswer"
-              defaults="Yes. With <0>Rallly Pro</0> you can hide the participant list, so each person sees the times that work without seeing who else responded. Pro also lets you add your school's logo and colours."
+              defaults="Yes. With <0>Kinpal Pro</0> you can hide participant names, so each person sees the times that work without seeing who else responded. Pro also lets you add your school's logo and colours."
               components={[
                 <LinkBase
                   key="pricing"
@@ -252,7 +252,7 @@ export async function generateMetadata(props: {
     description: t("iepMeetingsMetaDescription", {
       ns: "home",
       defaultValue:
-        "Rallly is a free scheduling poll for IEP and 504 meetings. Offer times, send parents and staff one link, and find a time that works. No account needed.",
+        "Kinpal is a free scheduling poll for IEP and 504 meetings. Offer times, send parents and staff one link, and find a time that works. No account needed.",
     }),
   };
 }

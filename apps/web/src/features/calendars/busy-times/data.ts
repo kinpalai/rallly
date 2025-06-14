@@ -29,7 +29,7 @@ const logger = createLogger("calendars/busy-times");
  * connection doesn't hide the others. `problem` says that it was, as the user
  * would otherwise look free.
  *
- * With `withEvents`, a time from a calendar Rallly may read events in says what
+ * With `withEvents`, a time from a calendar Kinpal may read events in says what
  * the user is busy with. The permission to create events allows it, and covers
  * the calendars the user owns. `needsEventAccess` says that connecting an
  * account again would add to these.

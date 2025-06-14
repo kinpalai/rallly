@@ -70,7 +70,7 @@ it("lets events be created only in the user's own calendars", async () => {
   expect(
     calendars.filter(({ isWritable }) => isWritable).map(({ id }) => id),
   ).toEqual(["main", "own"]);
-  // Whose calendar is shared with the user is not Rallly's to keep.
+  // Whose calendar is shared with the user is not Kinpal's to keep.
   expect(JSON.stringify(calendars)).not.toContain("colleague");
 });
 
@@ -123,7 +123,7 @@ describe("createEvent", () => {
     );
   const existing = { id: "x", webLink: "https://outlook.example.com/x" };
 
-  it("creates the event with its guests and Rallly's id", async () => {
+  it("creates the event with its guests and Kinpal's id", async () => {
     mockCalendar({});
     expect(await create()).toEqual({ url: "https://outlook.example.com/new" });
 

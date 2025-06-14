@@ -7,7 +7,7 @@ excerpt: >-
   en förfrågan genom att skriva ett namn.
 ---
 
-Om du bokar möten med samma personer om och om igen har du förmodligen behövt leta fram samma e-postadresser varje gång. Nu kan du spara dem i Rallly som kontakter, lägga dem i grupper och bjuda in en hel grupp till en förfrågan på en gång.
+Om du bokar möten med samma personer om och om igen har du förmodligen behövt leta fram samma e-postadresser varje gång. Nu kan du spara dem i Kinpal som kontakter, lägga dem i grupper och bjuda in en hel grupp till en förfrågan på en gång.
 
 ![Sidan Kontakter med nio personer, deras e-postadresser och grupperna de tillhör](/static/images/contacts/contacts.png)
 
@@ -29,25 +29,25 @@ Du kan också skriva namnet på en enskild kontakt för att bara bjuda in den pe
 
 Du kan också spara personer när de svarar. Öppna menyn bredvid en deltagare som har angett sin e-postadress på förfrågningssidan och välj **Lägg till i kontakter** eller **Lägg till i grupp**.
 
-Rallly lägger aldrig till någon i dina kontakter på egen hand. De enda personerna där är de som du själv har valt att spara.
+Kinpal lägger aldrig till någon i dina kontakter på egen hand. De enda personerna där är de som du själv har valt att spara.
 
 ## Dela kontakter med ditt team
 
-Kontakter tillhör ditt område, så alla i det kan använda och redigera samma lista. Om ditt område har mer än en medlem måste du ha [samarbete](https://support.rallly.co/spaces/collaboration) aktiverat för att kunna använda dem, vilket ingår i Rallly Pro.
+Kontakter tillhör ditt område, så alla i det kan använda och redigera samma lista. Om ditt område har mer än en medlem måste du ha [samarbete](https://support.kinpal.com/spaces/collaboration) aktiverat för att kunna använda dem, vilket ingår i Kinpal Pro.
 
 ## Tillgängligt i alla abonnemang
 
-Om det bara är du i ditt område är kontakter och grupper kostnadsfria. Att skicka e-postinbjudningar fungerar som tidigare. De första 10 är kostnadsfria, och [Rallly Pro](/pricing) inkluderar obegränsat antal e-postinbjudningar, upp till 100 per dag.
+Om det bara är du i ditt område är kontakter och grupper kostnadsfria. Att skicka e-postinbjudningar fungerar som tidigare. De första 10 är kostnadsfria, och [Kinpal Pro](/pricing) inkluderar obegränsat antal e-postinbjudningar, upp till 100 per dag.
 
 ## Läs mer
 
 Dokumentationen går igenom allt mer utförligt:
 
-- [Om kontakter](https://support.rallly.co/contacts/introduction)
-- [Lägga till och redigera kontakter](https://support.rallly.co/contacts/add)
-- [Använda grupper](https://support.rallly.co/contacts/groups)
-- [Bjuda in deltagare](https://support.rallly.co/polls/invite)
+- [Om kontakter](https://support.kinpal.com/contacts/introduction)
+- [Lägga till och redigera kontakter](https://support.kinpal.com/contacts/add)
+- [Använda grupper](https://support.kinpal.com/contacts/groups)
+- [Bjuda in deltagare](https://support.kinpal.com/polls/invite)
 
-Om något saknas eller inte fungerar som du förväntar dig kan du höra av dig på [feedback@rallly.co](mailto:feedback@rallly.co).
+Om något saknas eller inte fungerar som du förväntar dig kan du höra av dig på [feedback@kinpal.com](mailto:feedback@kinpal.com).
 
 Lycka till med bokningen :)

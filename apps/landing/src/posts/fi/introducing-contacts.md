@@ -7,7 +7,7 @@ excerpt: >-
   kutsu kaikki kyselyyn kirjoittamalla yhden nimen.
 ---
 
-Jos järjestät tapaamisia samojen ihmisten kanssa toistuvasti, olet luultavasti joutunut etsimään samat sähköpostiosoitteet joka kerta uudelleen. Nyt voit tallentaa heidät Ralllyyn yhteystietoina, lisätä heidät ryhmiin ja kutsua kokonaisen ryhmän kerralla kyselyyn.
+Jos järjestät tapaamisia samojen ihmisten kanssa toistuvasti, olet luultavasti joutunut etsimään samat sähköpostiosoitteet joka kerta uudelleen. Nyt voit tallentaa heidät Kinpalyn yhteystietoina, lisätä heidät ryhmiin ja kutsua kokonaisen ryhmän kerralla kyselyyn.
 
 ![Yhteystiedot-sivulla näkyy yhdeksän henkilöä sähköpostiosoitteineen ja ryhmineen](/static/images/contacts/contacts.png)
 
@@ -29,25 +29,25 @@ Avaa sivupalkista **Yhteystiedot**. Voit lisätä henkilöitä yksi kerrallaan t
 
 Voit myös tallentaa ihmisiä heidän vastatessaan. Avaa kyselysivullasi niiden osallistujien vieressä oleva valikko, jotka ovat jättäneet sähköpostiosoitteensa, ja valitse **Lisää yhteystietoihin** tai **Lisää ryhmään**.
 
-Rallly ei koskaan lisää ketään yhteystietoihisi itsestään. Siellä ovat vain ne ihmiset, jotka olet itse päättänyt tallentaa.
+Kinpal ei koskaan lisää ketään yhteystietoihisi itsestään. Siellä ovat vain ne ihmiset, jotka olet itse päättänyt tallentaa.
 
 ## Yhteystietojen jakaminen tiimin kanssa
 
-Yhteystiedot kuuluvat Tilaasi, joten kaikki sen jäsenet voivat käyttää ja muokata samaa luetteloa. Jos Tilassasi on enemmän kuin yksi jäsen, [yhteistyö](https://support.rallly.co/spaces/collaboration) on otettava käyttöön, jotta voit käyttää niitä. Yhteistyö sisältyy Rallly Prohon.
+Yhteystiedot kuuluvat Tilaasi, joten kaikki sen jäsenet voivat käyttää ja muokata samaa luetteloa. Jos Tilassasi on enemmän kuin yksi jäsen, [yhteistyö](https://support.kinpal.com/spaces/collaboration) on otettava käyttöön, jotta voit käyttää niitä. Yhteistyö sisältyy Kinpal Prohon.
 
 ## Saatavilla kaikissa tilauksissa
 
-Jos olet Tilasi ainoa jäsen, yhteystiedot ja ryhmät ovat maksuttomia. Sähköpostikutsujen lähettäminen toimii kuten ennenkin. Ensimmäiset 10 kutsua ovat maksuttomia, ja [Rallly Pro](/pricing) sisältää rajattomasti sähköpostikutsuja, enintään 100 päivässä.
+Jos olet Tilasi ainoa jäsen, yhteystiedot ja ryhmät ovat maksuttomia. Sähköpostikutsujen lähettäminen toimii kuten ennenkin. Ensimmäiset 10 kutsua ovat maksuttomia, ja [Kinpal Pro](/pricing) sisältää rajattomasti sähköpostikutsuja, enintään 100 päivässä.
 
 ## Lue lisää
 
 Ohjeissa kerrotaan kaikesta tarkemmin:
 
-- [Tietoja yhteystiedoista](https://support.rallly.co/contacts/introduction)
-- [Yhteystietojen lisääminen ja muokkaaminen](https://support.rallly.co/contacts/add)
-- [Ryhmien käyttäminen](https://support.rallly.co/contacts/groups)
-- [Osallistujien kutsuminen](https://support.rallly.co/polls/invite)
+- [Tietoja yhteystiedoista](https://support.kinpal.com/contacts/introduction)
+- [Yhteystietojen lisääminen ja muokkaaminen](https://support.kinpal.com/contacts/add)
+- [Ryhmien käyttäminen](https://support.kinpal.com/contacts/groups)
+- [Osallistujien kutsuminen](https://support.kinpal.com/polls/invite)
 
-Jos jotain puuttuu tai jokin ei toimi odottamallasi tavalla, kerro siitä osoitteessa [feedback@rallly.co](mailto:feedback@rallly.co).
+Jos jotain puuttuu tai jokin ei toimi odottamallasi tavalla, kerro siitä osoitteessa [feedback@kinpal.com](mailto:feedback@kinpal.com).
 
 Mukavia tapaamisten järjestämisiä :)

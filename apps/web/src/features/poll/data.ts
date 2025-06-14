@@ -775,7 +775,7 @@ export async function getPollWithAvailability({
    * email stays on the server: callers compare it, never return it.
    */
   guestClaim: { recoveryEmail: string | null; ownerIsGuest: boolean } | null;
-  /** Whether Rallly invites participants to the event the poll books. */
+  /** Whether Kinpal invites participants to the event the poll books. */
   sendsEventInvites: boolean;
 } | null> {
   const poll = await prisma.poll.findUnique({

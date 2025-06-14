@@ -83,11 +83,11 @@ it("says that the guests are notified", async () => {
   expect(screen.getByText(/its guests will be notified/)).toBeInTheDocument();
 });
 
-it("says that Rallly emails nobody in a space that sends its own emails", async () => {
+it("says that Kinpal emails nobody in a space that sends its own emails", async () => {
   space.sendsParticipantEmails = false;
   render(<Page />);
   await userEvent.click(screen.getByRole("button", { name: "Open" }));
-  expect(screen.getByText(/Rallly won't email its guests/)).toBeInTheDocument();
+  expect(screen.getByText(/Kinpal won't email its guests/)).toBeInTheDocument();
   expect(screen.queryByText(/will be notified/)).not.toBeInTheDocument();
 });
 

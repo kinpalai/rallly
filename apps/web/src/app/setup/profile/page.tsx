@@ -31,7 +31,7 @@ async function ProfileStep({ searchParams }: { searchParams: SearchParams }) {
     <SetupShell step="profile" email={user.email}>
       <OnboardingHeading
         title={
-          <Trans i18nKey="setupWelcomeTitle" defaults="Welcome to Rallly" />
+          <Trans i18nKey="setupWelcomeTitle" defaults="Welcome to Kinpal" />
         }
         description={
           <Trans

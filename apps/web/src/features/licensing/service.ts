@@ -28,7 +28,7 @@ export const LicenseApiConfig = Context.Reference<{
 }>("rallly/licensing/LicenseApiConfig", {
   defaultValue: () => ({
     apiUrl:
-      env.LICENSE_API_URL ?? "https://licensing.rallly.co/api/licensing/v1",
+      env.LICENSE_API_URL ?? "https://licensing.kinpal.com/api/licensing/v1",
     authToken: env.LICENSE_API_AUTH_TOKEN,
   }),
 });

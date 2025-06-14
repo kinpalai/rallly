@@ -6,7 +6,7 @@ import FinalizeHostEmail from "./finalized-host";
 const baseProps = {
   title: "Team Meeting",
   name: "Jane Doe",
-  pollUrl: "https://rallly.co/polls/abc",
+  pollUrl: "https://kinpal.com/polls/abc",
   date: "Friday, 12 June 2026",
   time: "6:00 PM to 7:00 PM BST",
   attendees: [],

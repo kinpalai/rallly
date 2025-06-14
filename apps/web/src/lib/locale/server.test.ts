@@ -4,7 +4,7 @@ import { LOCALE_COOKIE_NAME } from "./constants";
 import { setLocaleCookie } from "./server";
 
 const setCookies = (method: string) => {
-  const req = new NextRequest("https://app.rallly.co/login", { method });
+  const req = new NextRequest("https://app.kinpal.com/login", { method });
   const res = NextResponse.next();
   setLocaleCookie(req, res, "de");
   return res;

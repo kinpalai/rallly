@@ -140,7 +140,7 @@ export default function LocaleErrorBoundary({
         }
       />
       <ErrorPageLinkItem
-        href="https://support.rallly.co"
+        href="https://support.kinpal.com"
         icon={<LifeBuoyIcon className="size-4 text-muted-foreground" />}
         title={
           <Trans ns="invite" i18nKey="errorLinkSupport" defaults="Support" />

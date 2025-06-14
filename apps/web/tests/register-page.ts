@@ -52,7 +52,7 @@ export class RegisterPage {
     // New accounts have no name and go through onboarding: profile, then
     // space (personal is preselected).
     await this.page
-      .getByRole("heading", { name: "Welcome to Rallly" })
+      .getByRole("heading", { name: "Welcome to Kinpal" })
       .waitFor();
 
     // Each step is reached via a navigation, so like the login form it can

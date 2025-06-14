@@ -50,12 +50,12 @@ describe("buildCalendarEventInput", () => {
         ...params,
         locationText: "Room 4",
         conferencingUri: "https://meet.example.com/abc",
-        pollUrl: "https://rallly.co/invite/p1",
+        pollUrl: "https://kinpal.com/invite/p1",
       }),
     ).toMatchObject({
       location: "Room 4",
       description:
-        "Bring a laptop\n\nhttps://meet.example.com/abc\n\nhttps://rallly.co/invite/p1",
+        "Bring a laptop\n\nhttps://meet.example.com/abc\n\nhttps://kinpal.com/invite/p1",
     });
   });
 

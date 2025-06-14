@@ -5,7 +5,7 @@ category: Product
 excerpt: 保存经常一起安排活动的人，将他们加入群组，只需输入一个名字即可邀请整个群组参与投票。
 ---
 
-如果你总是和同一批人一起安排活动，可能每次都得翻找相同的电子邮件地址。现在，你可以将他们作为联系人保存到 Rallly 中，添加到群组，并一次性邀请整个群组参与投票。
+如果你总是和同一批人一起安排活动，可能每次都得翻找相同的电子邮件地址。现在，你可以将他们作为联系人保存到 Kinpal 中，添加到群组，并一次性邀请整个群组参与投票。
 
 ![联系人页面列出了九个人及其电子邮件地址和所属群组](/static/images/contacts/contacts.png)
 
@@ -27,25 +27,25 @@ excerpt: 保存经常一起安排活动的人，将他们加入群组，只需�
 
 你也可以在对方回复时保存联系人。在投票页面中，打开某位留下电子邮件地址的参与者旁边的菜单，然后选择 **添加到联系人** 或 **添加到群组**。
 
-Rallly 绝不会自行将任何人添加到你的联系人中。其中只有你主动选择保存的人。
+Kinpal 绝不会自行将任何人添加到你的联系人中。其中只有你主动选择保存的人。
 
 ## 与团队共享联系人
 
-联系人属于你的空间，因此空间中的所有人都可以使用和编辑同一份列表。如果你的空间中有多个成员，则需要启用[协作功能](https://support.rallly.co/spaces/collaboration)才能使用联系人。该功能包含在 Rallly Pro 中。
+联系人属于你的空间，因此空间中的所有人都可以使用和编辑同一份列表。如果你的空间中有多个成员，则需要启用[协作功能](https://support.kinpal.com/spaces/collaboration)才能使用联系人。该功能包含在 Kinpal Pro 中。
 
 ## 所有套餐均可使用
 
-如果你的空间中只有你自己，联系人和群组都是免费的。发送电子邮件邀请的方式不变。前 10 封邀请免费，而 [Rallly Pro](/pricing) 包含不限量的电子邮件邀请，每天最多可发送 100 封。
+如果你的空间中只有你自己，联系人和群组都是免费的。发送电子邮件邀请的方式不变。前 10 封邀请免费，而 [Kinpal Pro](/pricing) 包含不限量的电子邮件邀请，每天最多可发送 100 封。
 
 ## 了解更多
 
 文档中详细介绍了所有相关内容：
 
-- [关于联系人](https://support.rallly.co/contacts/introduction)
-- [添加和编辑联系人](https://support.rallly.co/contacts/add)
-- [使用群组](https://support.rallly.co/contacts/groups)
-- [邀请参与者](https://support.rallly.co/polls/invite)
+- [关于联系人](https://support.kinpal.com/contacts/introduction)
+- [添加和编辑联系人](https://support.kinpal.com/contacts/add)
+- [使用群组](https://support.kinpal.com/contacts/groups)
+- [邀请参与者](https://support.kinpal.com/polls/invite)
 
-如果有内容缺失，或者某些功能未按你的预期运行，请通过 [feedback@rallly.co](mailto:feedback@rallly.co) 告诉我。
+如果有内容缺失，或者某些功能未按你的预期运行，请通过 [feedback@kinpal.com](mailto:feedback@kinpal.com) 告诉我。
 
 祝你安排顺利 :)

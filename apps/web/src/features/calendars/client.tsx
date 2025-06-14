@@ -24,7 +24,7 @@ export function useBusyTimes({
    * period is made with, or the day before or after can seem to conflict.
    */
   timeZone: string;
-  /** Whether to say what the user is busy with, where Rallly may read it. */
+  /** Whether to say what the user is busy with, where Kinpal may read it. */
   withEvents?: boolean;
 }): {
   busyTimes: BusyTime[];

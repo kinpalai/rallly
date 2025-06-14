@@ -19,7 +19,7 @@ import { createUserInDb, loginWithEmail } from "./test-utils";
 const ZONE_A = "Asia/Kathmandu";
 const ZONE_B = "America/St_Johns";
 
-const HOST_EMAIL = "cross-tz-host@rallly.co";
+const HOST_EMAIL = "cross-tz-host@kinpal.com";
 
 const ZONED_POLL_ID = "cross-tz-zoned-poll";
 const PINNED_POLL_ID = "cross-tz-pinned-poll";
@@ -493,7 +493,7 @@ test.describe("cross-timezone rendering", () => {
   });
 });
 
-const ADMIN_HOST_EMAIL = "cross-tz-admin-host@rallly.co";
+const ADMIN_HOST_EMAIL = "cross-tz-admin-host@kinpal.com";
 const ADMIN_PINNED_POLL_ID = "cross-tz-admin-pinned-poll";
 const ADMIN_FLOATING_POLL_ID = "cross-tz-admin-floating-poll";
 // 17:00 in London (the host's zone), 21:45 in Kathmandu, 16:00 in UTC.

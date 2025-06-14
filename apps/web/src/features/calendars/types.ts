@@ -58,7 +58,7 @@ export type BusyTime = {
   start: Date;
   /** Exclusive. */
   end: Date;
-  /** What the user is busy with, where Rallly may read it. */
+  /** What the user is busy with, where Kinpal may read it. */
   event?: BusyEvent;
 };
 

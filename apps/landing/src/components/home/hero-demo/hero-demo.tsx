@@ -174,7 +174,7 @@ const CachedDemo = async ({
           }}
         >
           <DemoWindow>
-            <BrowserChrome url="app.rallly.co/polls/k3Xb9qLm/results" />
+            <BrowserChrome url="app.kinpal.com/polls/k3Xb9qLm/results" />
             <div className="flex min-h-0 flex-1 bg-gray-50 text-left text-sm">
               <DemoSidebar
                 t={t}

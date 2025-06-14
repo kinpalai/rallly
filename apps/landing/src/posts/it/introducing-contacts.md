@@ -7,7 +7,7 @@ excerpt: >-
   tutti a un sondaggio digitando un solo nome.
 ---
 
-Se organizzi riunioni sempre con le stesse persone, probabilmente ogni volta devi andare a cercare gli stessi indirizzi email. Ora puoi salvarli in Rallly come contatti, inserirli nei gruppi e invitare un intero gruppo a un sondaggio in una sola volta.
+Se organizzi riunioni sempre con le stesse persone, probabilmente ogni volta devi andare a cercare gli stessi indirizzi email. Ora puoi salvarli in Kinpal come contatti, inserirli nei gruppi e invitare un intero gruppo a un sondaggio in una sola volta.
 
 ![La pagina Contatti che mostra nove persone con i rispettivi indirizzi email e i gruppi a cui appartengono](/static/images/contacts/contacts.png)
 
@@ -29,25 +29,25 @@ Apri **Contatti** dalla barra laterale. Puoi aggiungere le persone una alla volt
 
 Puoi anche salvare le persone mentre rispondono. Nella pagina del sondaggio, apri il menu accanto a un partecipante che ha lasciato il proprio indirizzo email e scegli **Aggiungi ai contatti** oppure **Aggiungi al gruppo**.
 
-Rallly non aggiunge mai nessuno ai tuoi contatti autonomamente. Nell'elenco ci sono solo le persone che hai scelto di salvare.
+Kinpal non aggiunge mai nessuno ai tuoi contatti autonomamente. Nell'elenco ci sono solo le persone che hai scelto di salvare.
 
 ## Condividere i contatti con il tuo team
 
-I contatti appartengono al tuo spazio, quindi tutte le persone che ne fanno parte possono usare e modificare lo stesso elenco. Se il tuo spazio ha più di un membro, per usarli dovrai aver attivato la [collaborazione](https://support.rallly.co/spaces/collaboration), inclusa in Rallly Pro.
+I contatti appartengono al tuo spazio, quindi tutte le persone che ne fanno parte possono usare e modificare lo stesso elenco. Se il tuo spazio ha più di un membro, per usarli dovrai aver attivato la [collaborazione](https://support.kinpal.com/spaces/collaboration), inclusa in Kinpal Pro.
 
 ## Disponibili in ogni piano
 
-Se sei l'unica persona nel tuo spazio, i contatti e i gruppi sono gratuiti. L'invio degli inviti via email funziona come prima. I primi 10 sono gratuiti e [Rallly Pro](/pricing) include inviti via email illimitati, fino a 100 al giorno.
+Se sei l'unica persona nel tuo spazio, i contatti e i gruppi sono gratuiti. L'invio degli inviti via email funziona come prima. I primi 10 sono gratuiti e [Kinpal Pro](/pricing) include inviti via email illimitati, fino a 100 al giorno.
 
 ## Per saperne di più
 
 La documentazione spiega tutto più dettagliatamente:
 
-- [Informazioni sui contatti](https://support.rallly.co/contacts/introduction)
-- [Aggiungere e modificare i contatti](https://support.rallly.co/contacts/add)
-- [Usare i gruppi](https://support.rallly.co/contacts/groups)
-- [Invitare i partecipanti](https://support.rallly.co/polls/invite)
+- [Informazioni sui contatti](https://support.kinpal.com/contacts/introduction)
+- [Aggiungere e modificare i contatti](https://support.kinpal.com/contacts/add)
+- [Usare i gruppi](https://support.kinpal.com/contacts/groups)
+- [Invitare i partecipanti](https://support.kinpal.com/polls/invite)
 
-Se manca qualcosa o qualcosa non funziona come ti aspetti, scrivimi a [feedback@rallly.co](mailto:feedback@rallly.co).
+Se manca qualcosa o qualcosa non funziona come ti aspetti, scrivimi a [feedback@kinpal.com](mailto:feedback@kinpal.com).
 
 Buona organizzazione :)

@@ -8,7 +8,7 @@ import { blogImagePath } from "./helpers";
 
 const organizer = {
   id: "blog-contacts-user",
-  email: "blog-contacts@rallly.co",
+  email: "blog-contacts@kinpal.com",
   name: "Jessie Smith",
 };
 const spaceId = "blog-contacts-space";

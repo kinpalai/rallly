@@ -63,7 +63,7 @@ export function canCreateCalendarEvents({
   }
 }
 
-/** Whether Rallly reads what the user is busy with, not only when. */
+/** Whether Kinpal reads what the user is busy with, not only when. */
 export function canReadCalendarEvents({
   provider,
   scopes,
@@ -166,7 +166,7 @@ export function hasCalendar(
   );
 }
 
-/** Whether Rallly may create a user's event in a calendar, which must be theirs. */
+/** Whether Kinpal may create a user's event in a calendar, which must be theirs. */
 export function canCreateEventsIn({
   calendar,
   userId,

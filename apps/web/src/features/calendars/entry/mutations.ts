@@ -45,7 +45,7 @@ const logger = createLogger("calendars/entry");
  * Records, with the booking, that its event belongs in the host's calendar.
  * `createCalendarEntry` then creates it there. Until it has, a scheduled run
  * picks up an entry whose server stopped in between, so the guests always
- * hear from the calendar provider or from Rallly.
+ * hear from the calendar provider or from Kinpal.
  */
 export const recordCalendarEntry = Effect.fn(
   "calendars.entry.recordCalendarEntry",
@@ -100,7 +100,7 @@ export type CreateCalendarEntryResult =
 
 /**
  * Creates the event in the host's calendar, which invites the guests. When
- * that fails, Rallly's own invites are queued instead, with the event as
+ * that fails, Kinpal's own invites are queued instead, with the event as
  * their batch.
  */
 export const createCalendarEntry = Effect.fn(
@@ -130,7 +130,7 @@ export const createCalendarEntry = Effect.fn(
   // Any request without an answer may have created the event, whatever a
   // later one is told.
   let mayExist = isRepeat;
-  // As when Rallly's own queued invites go out: both can have changed since
+  // As when Kinpal's own queued invites go out: both can have changed since
   // the booking.
   const guests =
     entry.user.banned || !sendsParticipantEmail("event_invite", event.space)
@@ -224,7 +224,7 @@ export const createCalendarEntry = Effect.fn(
     return { status: "none" };
   }
 
-  // Rallly's invites go out now, so an event that may exist all the same is
+  // Kinpal's invites go out now, so an event that may exist all the same is
   // removed, quietly, to leave each guest one entry.
   const now = new Date(yield* Clock.currentTimeMillis);
   const recorded = yield* transaction(
@@ -572,7 +572,7 @@ const failWith = (message: string) => () => new QueuedEmailFailed({ message });
 
 /**
  * The queue handler for `calendar_event_not_removed`: asks the host to delete
- * a canceled event Rallly could not remove from their calendar. The subject
+ * a canceled event Kinpal could not remove from their calendar. The subject
  * is the calendar entry.
  */
 export const sendCalendarEventNotRemoved = Effect.fn(

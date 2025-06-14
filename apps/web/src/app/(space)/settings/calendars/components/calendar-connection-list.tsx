@@ -150,12 +150,12 @@ function CalendarConnection({ connection }: { connection: Connection }) {
             {connection.needsReconnect ? (
               <Trans
                 i18nKey="calendarNeedsReconnect"
-                defaults="This account is missing permissions that Rallly needs. Reconnect it to restore access."
+                defaults="This account is missing permissions that Kinpal needs. Reconnect it to restore access."
               />
             ) : (
               <Trans
                 i18nKey="calendarNeedsEventAccess"
-                defaults="Rallly can't create events in this account. Reconnect it to allow this."
+                defaults="Kinpal can't create events in this account. Reconnect it to allow this."
               />
             )}
           </AlertDescription>

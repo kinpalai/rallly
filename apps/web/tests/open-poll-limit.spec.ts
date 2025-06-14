@@ -184,7 +184,7 @@ test.describe("free organizer", () => {
         userId,
         spaceId,
         title: scheduledId,
-        uid: `${scheduledId}@rallly.co`,
+        uid: `${scheduledId}@kinpal.com`,
         start: new Date("2099-01-01T10:00:00Z"),
         end: new Date("2099-01-01T11:00:00Z"),
       },

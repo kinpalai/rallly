@@ -81,19 +81,19 @@ describe("PollSettingsForm require email setting on a free space", () => {
     render(<TestForm />);
     expect(
       screen.getByRole("switch", {
-        name: "Hide participant list Unlock with Rallly Pro",
+        name: "Hide participant list Unlock with Kinpal Pro",
       }),
     ).toBeInTheDocument();
 
     const trigger = screen.getByRole("combobox", { name: "Show results" });
     expect(
-      within(trigger).queryByRole("img", { name: "Unlock with Rallly Pro" }),
+      within(trigger).queryByRole("img", { name: "Unlock with Kinpal Pro" }),
     ).not.toBeInTheDocument();
     await user.click(trigger);
     expect(
       (await screen.findAllByRole("option")).map((option) =>
         Boolean(
-          within(option).queryByRole("img", { name: "Unlock with Rallly Pro" }),
+          within(option).queryByRole("img", { name: "Unlock with Kinpal Pro" }),
         ),
       ),
     ).toEqual([false, true, true]);

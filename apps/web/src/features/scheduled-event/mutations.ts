@@ -366,7 +366,7 @@ export const cancelScheduledEvent = Effect.fn(
  * Tells every attendee who hasn't declined that the event is canceled, once
  * the response is out. Call after the cancellation has committed: the email
  * carries the event as it is now, with the bumped sequence. Guests the host's
- * calendar provider invited hear from that provider instead: Rallly never sent
+ * calendar provider invited hear from that provider instead: Kinpal never sent
  * them an event to cancel.
  */
 export const sendScheduledEventCanceledEmails = Effect.fn(

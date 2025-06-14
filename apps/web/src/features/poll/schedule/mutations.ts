@@ -239,7 +239,7 @@ export type SchedulePollResult =
       participantCount: number;
       /**
        * Whether the event was created in the owner's calendar. When it
-       * failed, Rallly emailed the invites itself. While it is pending, a
+       * failed, Kinpal emailed the invites itself. While it is pending, a
        * scheduled run tries again and the invites wait for it. Null when the
        * owner has no calendar to create it in, or it was not to be added to
        * one.
@@ -402,7 +402,7 @@ export const schedulePoll = Effect.fn("pollSchedule.schedulePoll")(
     });
 
     const eventId = nanoid();
-    const uid = `${eventId}@rallly.co`;
+    const uid = `${eventId}@kinpal.com`;
 
     const pollConferencing = parsePollConferencing(poll.conferencing, {
       pollId: poll.id,
@@ -420,7 +420,7 @@ export const schedulePoll = Effect.fn("pollSchedule.schedulePoll")(
     const calendarDestination =
       chosenCalendarId === null ? null : availableCalendar;
     // Disconnected since the page loaded, say. The booking goes ahead and
-    // Rallly sends the invites, as when the provider refuses the event.
+    // Kinpal sends the invites, as when the provider refuses the event.
     const isCalendarUnavailable =
       typeof chosenCalendarId === "string" && !calendarDestination;
 
@@ -593,7 +593,7 @@ export const schedulePoll = Effect.fn("pollSchedule.schedulePoll")(
         );
 
         // Who the caller chose to tell, recorded and sent on in the webhook
-        // whether Rallly emails them or the space sends its own.
+        // whether Kinpal emails them or the space sends its own.
         const notifyParticipantIds = resolveNotifyParticipantIds({
           notify,
           participants,
@@ -711,7 +711,7 @@ export const schedulePoll = Effect.fn("pollSchedule.schedulePoll")(
         // Recorded or queued with the event so the selection is kept even if
         // the request dies before anything is sent. The calendar provider
         // sends the invites of an event it holds; if it can't create one,
-        // `createCalendarEntry` queues Rallly's.
+        // `createCalendarEntry` queues Kinpal's.
         if (calendarDestination) {
           yield* recordCalendarEntry({
             scheduledEventId: event.id,

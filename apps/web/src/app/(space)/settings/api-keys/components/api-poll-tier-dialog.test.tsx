@@ -275,7 +275,7 @@ describe("ApiPollTierDialog", () => {
     expect(option("2,500")).toBeChecked();
     expect(screen.getByRole("link", { name: "Contact us" })).toHaveAttribute(
       "href",
-      "mailto:support@rallly.co",
+      "mailto:support@kinpal.com",
     );
   });
 

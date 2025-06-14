@@ -402,7 +402,7 @@ describe("reopenPoll", () => {
     });
     mockEventFindUniqueOrThrow.mockResolvedValue({
       id: "event-1",
-      uid: "event-1@rallly.co",
+      uid: "event-1@kinpal.com",
       sequence: 1,
       title: "Planning",
       description: null,
