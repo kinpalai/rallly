@@ -60,7 +60,7 @@ export function createIcsFile(
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Rallly//Time zone meeting planner//EN",
+    "PRODID:-//Kinpal//Time zone meeting planner//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",

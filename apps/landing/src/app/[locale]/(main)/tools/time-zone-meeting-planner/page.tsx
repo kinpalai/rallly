@@ -576,7 +576,7 @@ export default async function Page(props: {
                 i18n={i18n}
                 ns="home"
                 i18nKey="timeZonePlannerFaq6Answer"
-                defaults="Pick a few options that are reasonable for most people and send them as a Rallly poll. Everyone votes for the times that suit them, and you choose the one with the most support."
+                defaults="Pick a few options that are reasonable for most people and send them as a Kinpal poll. Everyone votes for the times that suit them, and you choose the one with the most support."
               />
             }
           </FaqItem>
@@ -639,7 +639,7 @@ export async function generateMetadata(props: {
       absolute: t("timeZonePlannerMetaTitle", {
         ns: "home",
         defaultValue:
-          "Time zone meeting planner: find a time across cities | Rallly",
+          "Time zone meeting planner: find a time across cities | Kinpal",
       }),
     },
     description: t("timeZonePlannerMetaDescription", {

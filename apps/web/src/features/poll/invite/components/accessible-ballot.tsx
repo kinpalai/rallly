@@ -160,7 +160,7 @@ export function AccessibleBallot({
   lockup: React.ReactNode;
   /** Pinned to the foot of the sidebar from lg. */
   sidebarFooter?: React.ReactNode;
-  /** An invitation to make a poll, where the page still credits Rallly. */
+  /** An invitation to make a poll, where the page still credits Kinpal. */
   showCreatePollPrompt: boolean;
   /** A signed-in viewer's own details, which a new response starts with. */
   defaultName?: string;

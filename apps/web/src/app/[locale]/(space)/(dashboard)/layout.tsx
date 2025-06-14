@@ -100,7 +100,7 @@ export default async function Layout({
                     <SidebarMenuButton
                       render={
                         <a
-                          href="https://support.rallly.co"
+                          href="https://support.kinpal.com"
                           target="_blank"
                           rel="noopener noreferrer"
                         />
