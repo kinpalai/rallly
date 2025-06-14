@@ -2,9 +2,9 @@
 
 ## What this project does and where untrusted input enters
 
-Rallly is a Next.js meeting scheduling app (polls to find a time, scheduled
+Kinpal is a Next.js meeting scheduling app (polls to find a time, scheduled
 events, event types, workspaces called spaces). It runs as a multi-tenant SaaS
-(rallly.co) and as a self-hosted Docker image (`NEXT_PUBLIC_SELF_HOSTED=true`).
+(kinpal.com) and as a self-hosted Docker image (`NEXT_PUBLIC_SELF_HOSTED=true`).
 Treat every HTTP request as untrusted. Entry points, all under `apps/web/src`:
 
 - Server actions (`features/**/actions.ts`, safe-action + CASL) and pages under `app/`

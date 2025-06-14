@@ -89,7 +89,7 @@ type Env = {
   };
 };
 
-// The public URL has no `/api` prefix (https://api.rallly.co/v1/...), which
+// The public URL has no `/api` prefix (https://api.kinpal.com/v1/...), which
 // is also what a standalone API deployment would serve, so Hono mounts at
 // `/v1`. See `handler` below for how the app host's `/api/v1` reaches it.
 const app = new Hono<Env>().basePath("/v1");
@@ -325,7 +325,7 @@ async function buildOpenApiSpec() {
   const spec = await generateSpecs(app, {
     documentation: {
       info: {
-        title: "Rallly API",
+        title: "Kinpal API",
         version: "1.0.0",
         description: [
           "## Versioning",
@@ -1293,7 +1293,7 @@ app.post(
       "",
       "Each invitee gets a personal `inviteUrl`. A response made through it is tied to the invite, and the form starts with the invitee's email and, when you pass one, their `name` filled in. They can still change both.",
       "",
-      "Rallly emails the link on the space owner's behalf and counts it against the space owner's daily invite limit, as invites sent from the app are. When the space sends participant emails itself, nothing is emailed, the limit does not apply, and you deliver `inviteUrl` yourself.",
+      "Kinpal emails the link on the space owner's behalf and counts it against the space owner's daily invite limit, as invites sent from the app are. When the space sends participant emails itself, nothing is emailed, the limit does not apply, and you deliver `inviteUrl` yourself.",
       "",
       "An address gets one pending invite per poll: inviting it again fails with `ALREADY_INVITED`. An invite removed in the app can be sent again; it gets a new link and the old one stops working.",
     ].join("\n"),
@@ -1336,7 +1336,7 @@ app.post(
       },
       429: {
         description:
-          "Rate limit exceeded (`RATE_LIMIT_EXCEEDED`), or the space owner's daily invites are used up (`INVITE_LIMIT_EXCEEDED`). The invite limit applies only when Rallly emails the invite.",
+          "Rate limit exceeded (`RATE_LIMIT_EXCEEDED`), or the space owner's daily invites are used up (`INVITE_LIMIT_EXCEEDED`). The invite limit applies only when Kinpal emails the invite.",
         content: {
           "application/json": {
             schema: resolver(errorResponseSchema),
@@ -1504,11 +1504,11 @@ app.post(
     description: [
       "Schedules a poll on one of its options: the poll stops taking responses, its status becomes `scheduled` and the calendar event is created, as when the organizer finalizes it in the app. The poll must belong to the space associated with the API key. A poll is scheduled once; scheduling it again fails with `POLL_ALREADY_SCHEDULED`.",
       "",
-      "`notify` chooses who Rallly emails the time to: nobody (`none`, the default), every participant with an email address (`all`), or the participants you list in `notifyParticipantIds` (`selected`). The poll organizer always gets their own email with the calendar file.",
+      "`notify` chooses who Kinpal emails the time to: nobody (`none`, the default), every participant with an email address (`all`), or the participants you list in `notifyParticipantIds` (`selected`). The poll organizer always gets their own email with the calendar file.",
       "",
       "When the poll has a video call, the meeting is created first. If the provider fails, nothing is scheduled and the request can be retried.",
       "",
-      "Participants who share an email address get one email. When the space sends participant emails itself, Rallly emails no participants and the choice is only recorded. Either way the `poll.scheduled` webhook carries the chosen `notifyParticipantIds`.",
+      "Participants who share an email address get one email. When the space sends participant emails itself, Kinpal emails no participants and the choice is only recorded. Either way the `poll.scheduled` webhook carries the chosen `notifyParticipantIds`.",
     ].join("\n"),
     security: [{ bearerAuth: [] }],
     responses: {

@@ -22,7 +22,7 @@ const timeZone = "America/New_York";
 const pollId = "Kq7xN2pLw9Rt";
 const organizer = {
   id: "docs-workflow-user",
-  email: "docs-workflow@rallly.co",
+  email: "docs-workflow@kinpal.com",
   name: "Jessie Smith",
 };
 const spaceId = "docs-workflow-space";
@@ -181,8 +181,8 @@ async function showProductionUrls(page: Page) {
       const node = walker.currentNode;
       if (node.nodeValue?.includes(host)) {
         node.nodeValue = node.nodeValue
-          .replaceAll(origin, "https://app.rallly.co")
-          .replaceAll(host, "app.rallly.co");
+          .replaceAll(origin, "https://app.kinpal.com")
+          .replaceAll(host, "app.kinpal.com");
       }
     }
   }, new URL(page.url()).origin);

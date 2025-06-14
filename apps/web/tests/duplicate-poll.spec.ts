@@ -12,7 +12,7 @@ import {
  * instants that shift per viewer.
  */
 
-const HOST_EMAIL = "duplicate-poll-host@rallly.co";
+const HOST_EMAIL = "duplicate-poll-host@kinpal.com";
 const YEAR = new Date().getFullYear() + 1;
 
 async function cleanup() {

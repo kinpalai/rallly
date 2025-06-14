@@ -28,7 +28,7 @@ model Space {
   // included amount. Never lowers it and never adds to a purchased add-on.
   apiPollQuotaOverride         Int?       @map("api_poll_quota_override")
   // Set by hand by support for integrators who send their own participant
-  // emails. When on, Rallly emails no participant or invitee of this space's
+  // emails. When on, Kinpal emails no participant or invitee of this space's
   // polls: no invites, response confirmations, edit links, booked event
   // invites, RSVP confirmations or cancellations. Emails to the host and
   // members are unaffected.

@@ -22,15 +22,15 @@ import {
  * their response.
  */
 
-const PRO_HOST = "email-invites-pro@rallly.co";
-const FREE_HOST = "email-invites-free@rallly.co";
-const MULTI_SPACE_HOST = "email-invites-multi-space@rallly.co";
-const CLEAN_URL_HOST = "email-invites-clean-url@rallly.co";
-const CSV_HOST = "email-invites-csv@rallly.co";
-const SUGGESTIONS_HOST = "email-invites-suggestions@rallly.co";
-const SUGGESTIONS_MEMBER = "email-invites-suggestions-member@rallly.co";
-const INVITEE = "email-invitee@rallly.co";
-const SECOND_INVITEE = "email-invitee-2@rallly.co";
+const PRO_HOST = "email-invites-pro@kinpal.com";
+const FREE_HOST = "email-invites-free@kinpal.com";
+const MULTI_SPACE_HOST = "email-invites-multi-space@kinpal.com";
+const CLEAN_URL_HOST = "email-invites-clean-url@kinpal.com";
+const CSV_HOST = "email-invites-csv@kinpal.com";
+const SUGGESTIONS_HOST = "email-invites-suggestions@kinpal.com";
+const SUGGESTIONS_MEMBER = "email-invites-suggestions-member@kinpal.com";
+const INVITEE = "email-invitee@kinpal.com";
+const SECOND_INVITEE = "email-invitee-2@kinpal.com";
 const POLL_TITLE = "Email Invites Poll";
 
 test.describe.configure({ mode: "serial" });
@@ -444,7 +444,7 @@ test.describe("Email invites", () => {
       name: "guests.csv",
       mimeType: "text/csv",
       buffer: Buffer.from(
-        "name;email\nAlex Kim;csv-alex@rallly.co\n;csv-sam@rallly.co\nBroken;csv-broken@",
+        "name;email\nAlex Kim;csv-alex@kinpal.com\n;csv-sam@kinpal.com\nBroken;csv-broken@",
       ),
     });
     await expect(
@@ -452,7 +452,7 @@ test.describe("Email invites", () => {
     ).toContainText("Invalid email");
 
     // Typed addresses join the imported ones; a repeat doesn't add a row.
-    await addAddress(dialog, "csv-sam@rallly.co, csv-typed@rallly.co");
+    await addAddress(dialog, "csv-sam@kinpal.com, csv-typed@kinpal.com");
     await expect(dialog.getByRole("listitem")).toHaveCount(4);
 
     // A pasted column keeps its lines apart, with what's wrong left to fix.
@@ -470,15 +470,15 @@ test.describe("Email invites", () => {
           }),
         );
       }, text);
-    await pasteAtStart("csv-typed@rallly.co\nbroken@");
+    await pasteAtStart("csv-typed@kinpal.com\nbroken@");
     await expect(field).toHaveValue("broken@");
     await expect(dialog.getByRole("listitem")).toHaveCount(4);
     // A line break at the end still separates it from what was there.
-    await pasteAtStart("csv-pasted@rallly.co\n");
+    await pasteAtStart("csv-pasted@kinpal.com\n");
     await expect(dialog.getByRole("listitem")).toHaveCount(5);
     await expect(field).toHaveValue("broken@");
     await dialog
-      .getByRole("button", { name: "Remove csv-pasted@rallly.co" })
+      .getByRole("button", { name: "Remove csv-pasted@kinpal.com" })
       .click();
     await field.fill("");
 
@@ -492,9 +492,9 @@ test.describe("Email invites", () => {
         orderBy: { email: "asc" },
       }),
     ).toEqual([
-      { email: "csv-alex@rallly.co", name: "Alex Kim" },
-      { email: "csv-sam@rallly.co", name: null },
-      { email: "csv-typed@rallly.co", name: null },
+      { email: "csv-alex@kinpal.com", name: "Alex Kim" },
+      { email: "csv-sam@kinpal.com", name: null },
+      { email: "csv-typed@kinpal.com", name: null },
     ]);
   });
 
@@ -561,19 +561,19 @@ test.describe("Email invites", () => {
     await createPastPoll({
       key: "past",
       invites: [
-        { email: "past-jessie@rallly.co", name: "Jessie Smith" },
-        { email: "past-alex@rallly.co", name: "Alex Kim" },
-        { email: "past-nameless@rallly.co" },
-        { email: "past-removed@rallly.co", revokedAt: new Date() },
+        { email: "past-jessie@kinpal.com", name: "Jessie Smith" },
+        { email: "past-alex@kinpal.com", name: "Alex Kim" },
+        { email: "past-nameless@kinpal.com" },
+        { email: "past-removed@kinpal.com", revokedAt: new Date() },
       ],
       participants: [
-        { email: "Past-Robin@rallly.co", name: "Robin Lee" },
+        { email: "Past-Robin@kinpal.com", name: "Robin Lee" },
         // Invited too, so listed once, under the name the host gave.
-        { email: "Past-Jessie@rallly.co", name: "jess" },
+        { email: "Past-Jessie@kinpal.com", name: "jess" },
         { name: "No Email" },
         { email: SUGGESTIONS_HOST, name: "Host as a guest" },
         {
-          email: "past-host-alias@rallly.co",
+          email: "past-host-alias@kinpal.com",
           name: "Host",
           userId: user.id,
         },
@@ -582,25 +582,25 @@ test.describe("Email invites", () => {
     await createPastPoll({
       key: "deleted",
       deleted: true,
-      invites: [{ email: "past-deleted@rallly.co" }],
+      invites: [{ email: "past-deleted@kinpal.com" }],
       participants: [
-        { email: "past-deleted-response@rallly.co", name: "Deleted" },
+        { email: "past-deleted-response@kinpal.com", name: "Deleted" },
       ],
     });
     await createPastPoll({
       key: "member",
       userId: member.id,
-      invites: [{ email: "past-member@rallly.co" }],
+      invites: [{ email: "past-member@kinpal.com" }],
       participants: [
-        { email: "past-member-response@rallly.co", name: "Member's" },
+        { email: "past-member-response@kinpal.com", name: "Member's" },
       ],
     });
     await createPastPoll({
       key: "other-space",
       spaceId: otherSpace.id,
-      invites: [{ email: "past-other-space@rallly.co" }],
+      invites: [{ email: "past-other-space@kinpal.com" }],
       participants: [
-        { email: "past-other-space-response@rallly.co", name: "Other space" },
+        { email: "past-other-space-response@kinpal.com", name: "Other space" },
       ],
     });
 
@@ -638,7 +638,7 @@ test.describe("Email invites", () => {
     await expect(options).toHaveCount(1);
 
     // Enter without choosing a suggestion adds what was typed.
-    await field.pressSequentially("past-nameless@rallly.com");
+    await field.pressSequentially("past-nameless@kinpal.comm");
     await field.press("Enter");
     await expect(dialog.getByRole("listitem")).toHaveCount(4);
 
@@ -649,7 +649,7 @@ test.describe("Email invites", () => {
     await expect(options).toHaveCount(0);
     await expect(dialog).toBeVisible();
     await dialog
-      .getByRole("button", { name: "Remove past-nameless@rallly.com" })
+      .getByRole("button", { name: "Remove past-nameless@kinpal.comm" })
       .click();
 
     await dialog.getByRole("button", { name: "Send 3 invites" }).click();
@@ -661,9 +661,9 @@ test.describe("Email invites", () => {
         orderBy: { email: "asc" },
       }),
     ).toEqual([
-      { email: "past-alex@rallly.co", name: "Alex Kim" },
-      { email: "past-jessie@rallly.co", name: "Jessie Smith" },
-      { email: "past-robin@rallly.co", name: "Robin Lee" },
+      { email: "past-alex@kinpal.com", name: "Alex Kim" },
+      { email: "past-jessie@kinpal.com", name: "Jessie Smith" },
+      { email: "past-robin@kinpal.com", name: "Robin Lee" },
     ]);
 
     // People already invited are only found by searching, and can't be picked.
@@ -679,7 +679,7 @@ test.describe("Email invites", () => {
     await prisma.participant.create({
       data: {
         name: "Nameless",
-        email: "Past-Nameless@rallly.co",
+        email: "Past-Nameless@kinpal.com",
         token: "suggestions-current-response",
         poll: {
           connect: {
@@ -708,10 +708,10 @@ test.describe("Email invites", () => {
     await field.click();
     await expect(options).toHaveCount(2);
     await expect(
-      options.filter({ hasText: "past-member@rallly.co" }),
+      options.filter({ hasText: "past-member@kinpal.com" }),
     ).toBeVisible();
     await expect(
-      options.filter({ hasText: "past-member-response@rallly.co" }),
+      options.filter({ hasText: "past-member-response@kinpal.com" }),
     ).toBeVisible();
   });
 
@@ -728,7 +728,7 @@ test.describe("Email invites", () => {
     await newPollPage.create({ name: `${POLL_TITLE} Free` });
 
     const tile = page.getByRole("button", { name: /^Invite by email/ }).first();
-    await expect(tile.getByText("Unlock with Rallly Pro")).not.toBeAttached();
+    await expect(tile.getByText("Unlock with Kinpal Pro")).not.toBeAttached();
     await tile.click();
     const dialog = page.getByRole("dialog", { name: "Invite by email" });
     await expect(dialog.getByText("10 invites left")).toBeVisible();
@@ -758,7 +758,7 @@ test.describe("Email invites", () => {
     await expect(
       dialog.getByText("1 invite left", { exact: true }),
     ).toBeVisible();
-    await addAddress(dialog, `${SECOND_INVITEE}, email-invitee-3@rallly.co`);
+    await addAddress(dialog, `${SECOND_INVITEE}, email-invitee-3@kinpal.com`);
     await expect(
       dialog.getByText("You have 1 free invite left."),
     ).toBeVisible();
@@ -766,7 +766,7 @@ test.describe("Email invites", () => {
       dialog.getByRole("button", { name: "Send 2 invites" }),
     ).toBeDisabled();
     await dialog
-      .getByRole("button", { name: "Remove email-invitee-3@rallly.co" })
+      .getByRole("button", { name: "Remove email-invitee-3@kinpal.com" })
       .click();
 
     // Someone who answered through the shared link spends nothing.
@@ -777,14 +777,14 @@ test.describe("Email invites", () => {
       data: {
         pollId,
         name: "Link Guest",
-        email: "Link-Guest@rallly.co",
+        email: "Link-Guest@kinpal.com",
         token: "email-invites-link-guest",
       },
     });
     await reopenInviteDialog(page);
-    await addAddress(dialog, `${SECOND_INVITEE}, link-guest@rallly.co`);
+    await addAddress(dialog, `${SECOND_INVITEE}, link-guest@kinpal.com`);
     await expect(
-      dialog.getByRole("listitem").filter({ hasText: "link-guest@rallly.co" }),
+      dialog.getByRole("listitem").filter({ hasText: "link-guest@kinpal.com" }),
     ).toContainText("Already responded");
 
     // The last free invite goes out, then the form gives way.

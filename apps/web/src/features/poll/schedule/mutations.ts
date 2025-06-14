@@ -388,7 +388,7 @@ export async function schedulePoll({
   });
 
   const eventId = nanoid();
-  const uid = `${eventId}@rallly.co`;
+  const uid = `${eventId}@kinpal.com`;
 
   const pollConferencing = parsePollConferencing(poll.conferencing, {
     pollId: poll.id,
@@ -559,7 +559,7 @@ export async function schedulePoll({
         ]);
 
         // Who the caller chose to tell, recorded and sent on in the webhook
-        // whether Rallly emails them or the space sends its own.
+        // whether Kinpal emails them or the space sends its own.
         const notifyParticipantIds = resolveNotifyParticipantIds({
           notify,
           participants,

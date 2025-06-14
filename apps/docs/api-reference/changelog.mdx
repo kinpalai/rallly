@@ -5,7 +5,7 @@ description: "Changes to the API, newest first."
 ---
 
 <Update label="2026-12-07">
-- `POST /polls/{pollId}/schedule` schedules a poll on one of its options, as finalizing it in the app does. `notify` chooses who Rallly emails the time to: `none` (the default), `all` participants with an email address, or the `selected` participants listed in `notifyParticipantIds`. The `poll.scheduled` webhook carries the resolved `notifyParticipantIds`. New error codes: `OPTION_NOT_FOUND`, `UNKNOWN_PARTICIPANT`, `POLL_ALREADY_SCHEDULED`, `CONFERENCING_MISSING_PERMISSION`, `CONFERENCING_CANNOT_HOST` and `CONFERENCING_FAILED`.
+- `POST /polls/{pollId}/schedule` schedules a poll on one of its options, as finalizing it in the app does. `notify` chooses who Kinpal emails the time to: `none` (the default), `all` participants with an email address, or the `selected` participants listed in `notifyParticipantIds`. The `poll.scheduled` webhook carries the resolved `notifyParticipantIds`. New error codes: `OPTION_NOT_FOUND`, `UNKNOWN_PARTICIPANT`, `POLL_ALREADY_SCHEDULED`, `CONFERENCING_MISSING_PERMISSION`, `CONFERENCING_CANNOT_HOST` and `CONFERENCING_FAILED`.
 </Update>
 
 <Update label="2026-12-06">
@@ -19,7 +19,7 @@ description: "Changes to the API, newest first."
 </Update>
 
 <Update label="2026-12-03">
-- `POST /polls/{pollId}/invites` invites someone to an open poll by email. Pass an optional `name` and it fills in the name on their response when they open their personal `inviteUrl`. New error codes: `POLL_NOT_OPEN`, `ALREADY_INVITED`, `ALREADY_RESPONDED`, `INVITE_LIMIT_EXCEEDED` and `INVITE_EMAIL_FAILED`. When the space sends participant emails itself, Rallly emails nothing and the invite limits do not apply.
+- `POST /polls/{pollId}/invites` invites someone to an open poll by email. Pass an optional `name` and it fills in the name on their response when they open their personal `inviteUrl`. New error codes: `POLL_NOT_OPEN`, `ALREADY_INVITED`, `ALREADY_RESPONDED`, `INVITE_LIMIT_EXCEEDED` and `INVITE_EMAIL_FAILED`. When the space sends participant emails itself, Kinpal emails nothing and the invite limits do not apply.
 - The `poll.invite.created` webhook carries the invitee's `name`, or `null` when none was given.
 - The `poll.participant.created` and `poll.participant.updated` webhooks carry `participant.invite`, `{ id, email }`, when the response came through an invitee's personal link, and `null` otherwise, so a response can be matched to the invite that asked for it.
 </Update>
@@ -39,7 +39,7 @@ See [Poll quota](/api-reference/rate-limits#poll-quota).
 </Update>
 
 <Update label="2026-11-10">
-The private API at `https://app.rallly.co/api/private` is removed. Every request to it returns `410 Gone` with the `GONE` error code. `/v1` is unchanged. See [Migrating from the private API](/api-reference/migrating-from-the-private-api).
+The private API at `https://app.kinpal.com/api/private` is removed. Every request to it returns `410 Gone` with the `GONE` error code. `/v1` is unchanged. See [Migrating from the private API](/api-reference/migrating-from-the-private-api).
 </Update>
 
 <Update label="2026-09-22">

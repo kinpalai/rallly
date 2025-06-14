@@ -1436,7 +1436,7 @@
   "webhookHealthLastAttemptWithStatus": "3f13b6439f2af6e9",
   "webhookHealthRetryPolicy": "b0fe2fdf529a92d3",
   "webhookHealthTurnBackOn": "c6378c6824661451",
-  "webhookHealthTurnedOffByRallly": "58367337b90b2c6b",
+  "webhookHealthTurnedOffByKinpal": "58367337b90b2c6b",
   "webhookHealthTurnedOffReason": "4b4aec4426e79715",
   "webhookLastDeliverySucceeded": "1c5c90af43d404ed",
   "webhookLimitReached": "3b9348aa3ef039d6",

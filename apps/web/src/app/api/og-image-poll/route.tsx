@@ -61,35 +61,7 @@ function renderPreview({
     <div tw="flex relative flex-col bg-gray-100 w-full h-full px-[80px] py-[70px] items-start justify-center">
       <div tw="h-full flex flex-col w-full justify-start">
         <div tw="flex justify-between items-center w-full">
-          {brand ? (
-            <div tw="flex items-center">
-              {brand.icon ? (
-                // biome-ignore lint/performance/noImgElement: rendered to a PNG, not the DOM
-                <img
-                  src={brand.icon}
-                  alt=""
-                  width={81}
-                  height={81}
-                  tw="mr-6 rounded-xl"
-                  style={{ objectFit: "contain" }}
-                />
-              ) : null}
-              <div
-                tw="text-gray-800 text-[44px] font-semibold tracking-tight"
-                style={{
-                  display: "block",
-                  maxWidth: 700,
-                  overflow: "hidden",
-                  whiteSpace: "nowrap",
-                  textOverflow: "ellipsis",
-                }}
-              >
-                {brand.name}
-              </div>
-            </div>
-          ) : (
-            <Logo height={81} width={370} />
-          )}
+          <Logo height={64} width={64} />
           <div tw="flex text-gray-800 text-3xl tracking-tight font-semibold">
             <span tw="bg-gray-200 px-6 py-3 rounded-full">Invite</span>
           </div>

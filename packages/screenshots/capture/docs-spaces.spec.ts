@@ -149,7 +149,7 @@ test.describe("billing", () => {
 
   test("billing and seats screenshots", async ({ page }) => {
     await deleteAllMessages();
-    await loginWithEmail(page, { email: "dev@rallly.co" });
+    await loginWithEmail(page, { email: "dev@kinpal.com" });
 
     await page.goto("/settings/billing");
     await page.waitForLoadState("networkidle");
@@ -188,7 +188,7 @@ test.describe("billing", () => {
 
 test("spaces and poll admin screenshots", async ({ page }) => {
   await deleteAllMessages();
-  await loginWithEmail(page, { email: "dev@rallly.co" });
+  await loginWithEmail(page, { email: "dev@kinpal.com" });
 
   await page.goto("/settings/members");
   await page.waitForLoadState("networkidle");

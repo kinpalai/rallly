@@ -119,7 +119,7 @@ test.describe("edit time zone", () => {
 });
 
 test.describe("floating poll time zone", () => {
-  const hostEmail = "floating-zone-host@rallly.co";
+  const hostEmail = "floating-zone-host@kinpal.com";
   const votedPollId = "floating-zone-voted-poll";
   const unvotedPollId = "floating-zone-unvoted-poll";
   let page: Page;
