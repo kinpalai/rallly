@@ -14,7 +14,7 @@ const withBundleAnalyzer = createBundleAnalyzer({
 });
 
 const nextConfig: NextConfig = {
-  allowedDevOrigins: [process.env.DEV_DOMAIN ?? "web.rallly.localhost"],
+  allowedDevOrigins: [process.env.DEV_DOMAIN ?? "web.kinpal.localhost"],
   experimental: {
     agentUpgrade: "security",
     staleTimes: {
