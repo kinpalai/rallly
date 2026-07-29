@@ -1,5 +1,6 @@
 import "./globals.css";
 
+import { GoogleAnalytics } from "@next/third-parties/google";
 import { Toaster } from "@rallly/ui/sonner";
 import { domAnimation, LazyMotion } from "motion/react";
 import type { Metadata, Viewport } from "next";
@@ -61,6 +62,7 @@ export default async function Root({
 }) {
   const locale = await getLocale();
   const { brandingConfig, instancePolicy, resources } = await loadData(locale);
+  const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
   const brandingStyles = {
     "--primary-light": brandingConfig.primaryColor.light,
@@ -120,6 +122,7 @@ export default async function Root({
           </FeatureFlagsProvider>
         </ThemeProvider>
       </body>
+      {gaId && <GoogleAnalytics gaId={gaId} />}
     </html>
   );
 }
