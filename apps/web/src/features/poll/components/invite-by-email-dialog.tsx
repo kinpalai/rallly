@@ -660,7 +660,7 @@ function InviteByEmailForm({
             </button>
             <a
               href={csvTemplateUrl}
-              download="rallly-invite-template.csv"
+              download="kinpal-invite-template.csv"
               className="inline-flex items-center gap-1.5 rounded-sm text-muted-foreground text-sm hover:text-foreground focus-visible:outline-2 focus-visible:outline-primary"
             >
               <DownloadIcon aria-hidden="true" className="size-4" />
