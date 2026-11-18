@@ -8,7 +8,7 @@ import {
 const event = {
   title: "Meeting",
   description: "London: 2:00 PM\nNew York: 9:00 AM",
-  url: "https://rallly.co/tools/time-zone-meeting-planner?p=london",
+  url: "https://kinpal.com/tools/time-zone-meeting-planner?p=london",
   start: new Date("2026-12-02T14:00:00Z"),
   end: new Date("2026-12-02T15:00:00Z"),
 };
@@ -44,7 +44,7 @@ describe("createIcsFile", () => {
   it("writes UTC start and end", () => {
     expect(lines).toContain("DTSTART:20261202T140000Z");
     expect(lines).toContain("DTEND:20261202T150000Z");
-    expect(lines).toContain("UID:abc@rallly.co");
+    expect(lines).toContain("UID:abc@kinpal.com");
   });
 
   it("escapes text values", () => {

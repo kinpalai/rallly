@@ -64,7 +64,7 @@ export function createIcsFile(
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",
-    `UID:${event.uid}@rallly.co`,
+    `UID:${event.uid}@kinpal.com`,
     `DTSTAMP:${formatUtc(event.now)}`,
     `DTSTART:${formatUtc(event.start)}`,
     `DTEND:${formatUtc(event.end)}`,

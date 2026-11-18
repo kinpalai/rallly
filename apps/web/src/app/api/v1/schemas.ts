@@ -700,7 +700,7 @@ export const pollInviteSchema = z
     inviteUrl: z.string().meta({
       description:
         "The invitee's personal link. A response made through it is tied to this invite and starts with their name and email filled in. Anyone holding it can respond as the invitee, so share it only with them.",
-      example: "https://rallly.co/invite/Xk3pQ9vLm2Ab?token=abc123",
+      example: "https://kinpal.com/invite/Xk3pQ9vLm2Ab?token=abc123",
     }),
     createdAt: z.iso.datetime().meta({ example: "2025-01-10T12:00:00.000Z" }),
   })

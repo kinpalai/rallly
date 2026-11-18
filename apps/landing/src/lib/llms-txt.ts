@@ -62,7 +62,7 @@ Kinpal is mostly used by people who schedule meetings for groups that don't shar
 
 ## Tools
 
-- Time zone meeting planner: line up working hours across cities, drag to find a meeting time that suits everyone, and share it with one link. https://rallly.co/tools/time-zone-meeting-planner
+- Time zone meeting planner: line up working hours across cities, drag to find a meeting time that suits everyone, and share it with one link. https://kinpal.com/tools/time-zone-meeting-planner
 
 ## Privacy and security
 

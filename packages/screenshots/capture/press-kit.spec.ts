@@ -165,7 +165,7 @@ async function showProductionHost(page: Page) {
     );
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
       if (node.nodeValue?.includes(host)) {
-        node.nodeValue = node.nodeValue.replace(host, "app.rallly.co");
+        node.nodeValue = node.nodeValue.replace(host, "app.kinpal.com");
       }
     }
   }, new URL(page.url()).host);
