@@ -36,7 +36,7 @@ describe("proxy", () => {
 
   it("sets the locale cookie on GET but not on a server action", async () => {
     const page = await proxy(request("GET", "/login"));
-    expect(page.cookies.get("rallly_locale")?.value).toBe("en");
+    expect(page.cookies.get("kinpal_locale")?.value).toBe("en");
     const action = await proxy(request("POST", "/login"));
     expect(action.cookies.getAll()).toEqual([]);
   });
@@ -99,7 +99,7 @@ describe("proxy matcher", () => {
     "/favicon.ico",
     "/manifest.json",
     "/static/logo.svg",
-    "/images/rallly-logo-mark.png",
+    "/images/kinpal-logo-mark.png",
     "/locales/en/app.json",
     "/_next/static/chunks/a.js",
     "/api/status",
