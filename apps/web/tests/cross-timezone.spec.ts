@@ -355,7 +355,7 @@ test.describe("cross-timezone rendering", () => {
     });
     await context.addCookies([
       {
-        name: "rallly_time_zone_override",
+        name: "kinpal_time_zone_override",
         value: ZONE_B,
         url: baseURL ?? "http://localhost:3002",
       },
